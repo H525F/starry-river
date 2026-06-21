@@ -56,9 +56,9 @@ container.appendChild(renderer.domElement);
 const composer = new EffectComposer(renderer);
 composer.addPass(new RenderPass(scene, camera));
 const bloomPass = new UnrealBloomPass(new THREE.Vector2(window.innerWidth/2, window.innerHeight/2), 0.8, 0.4, 0.85);
-bloomPass.threshold = 0.15;
-bloomPass.strength = 1.0;
-bloomPass.radius = 0.5;
+bloomPass.threshold = 0.3;
+bloomPass.strength = 0.6;
+bloomPass.radius = 0.3;
 composer.addPass(bloomPass);
 
 const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.5, 3500);
@@ -183,7 +183,7 @@ function makePupilGradTex(innerColor, outerColor, size = 512) {
 // ============================================
 function createBackgroundStars() {
     // === 第1层：远景极密星场 (20000颗，5层深度) ===
-    const bgCount = 15000;
+    const bgCount = 8000;
     const bgPos = new Float32Array(bgCount * 3), bgCol = new Float32Array(bgCount * 3), bgSiz = new Float32Array(bgCount);
     const spectra = [
         [0.45,0.5,1.0],[0.55,0.65,1.0],[0.7,0.75,1.0],[0.88,0.9,1.0],
@@ -216,7 +216,7 @@ function createBackgroundStars() {
     });
     state.bgStars=new THREE.Points(bgG,bgM);state.bgStars.name='bgStars';scene.add(state.bgStars);
 // 第二层：随机细碎繁星25000颗
-var s2C=12000,s2P=new Float32Array(s2C*3),s2L=new Float32Array(s2C*3);
+var s2C=5000,s2P=new Float32Array(s2C*3),s2L=new Float32Array(s2C*3);
 for(var i=0;i<s2C;i++){var th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1),r=10+Math.random()*80;
 s2P[i*3]=r*Math.sin(ph)*Math.cos(th);s2P[i*3+1]=r*Math.sin(ph)*Math.sin(th);s2P[i*3+2]=r*Math.cos(ph);
 var b=0.1+Math.random()*0.35;s2L[i*3]=0.6*b;s2L[i*3+1]=0.7*b;s2L[i*3+2]=1*b;}
@@ -224,7 +224,7 @@ var s2G=new THREE.BufferGeometry();s2G.setAttribute('position',new THREE.BufferA
 var s2M=new THREE.Points(s2G,new THREE.PointsMaterial({size:0.07,sizeAttenuation:true,vertexColors:true,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true,opacity:0.5}));
 s2M.name='secondaryStars';scene.add(s2M);
 // 第三层：远景微弱星云15000颗
-var s3C=8000,s3P=new Float32Array(s3C*3),s3L=new Float32Array(s3C*3);
+var s3C=4000,s3P=new Float32Array(s3C*3),s3L=new Float32Array(s3C*3);
 for(var i=0;i<s3C;i++){var th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1),r=40+Math.random()*90;
 s3P[i*3]=r*Math.sin(ph)*Math.cos(th);s3P[i*3+1]=r*Math.sin(ph)*Math.sin(th);s3P[i*3+2]=r*Math.cos(ph);
 var t=Math.random();s3L[i*3]=t<0.4?0.2:(t<0.7?0.15:0.08);s3L[i*3+1]=t<0.4?0.12:(t<0.7?0.25:0.1);s3L[i*3+2]=t<0.4?0.35:(t<0.7?0.3:0.08);}
@@ -232,7 +232,7 @@ var s3G=new THREE.BufferGeometry();s3G.setAttribute('position',new THREE.BufferA
 var s3M=new THREE.Points(s3G,new THREE.PointsMaterial({size:0.18,sizeAttenuation:true,vertexColors:true,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true,opacity:0.2}));
 s3M.name='farNebula';scene.add(s3M);
 // 第四层：辅助填充小星体30000颗
-var s4C=10000,s4P=new Float32Array(s4C*3),s4L=new Float32Array(s4C*3);
+var s4C=5000,s4P=new Float32Array(s4C*3),s4L=new Float32Array(s4C*3);
 for(var i=0;i<s4C;i++){var th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1),r=3+Math.random()*55;
 s4P[i*3]=r*Math.sin(ph)*Math.cos(th);s4P[i*3+1]=r*Math.sin(ph)*Math.sin(th)*0.08;s4P[i*3+2]=r*Math.cos(ph);
 var b=0.08+Math.random()*0.25;s4L[i*3]=0.5*b;s4L[i*3+1]=0.6*b;s4L[i*3+2]=0.9*b;}
@@ -241,7 +241,7 @@ var s4M=new THREE.Points(s4G,new THREE.PointsMaterial({size:0.06,sizeAttenuation
 s4M.name='fillStars';scene.add(s4M);
 
     // === 第2层：壮丽银河带 (8000颗，沿盘面蜿蜒) ===
-    const mwCount=4000;
+    const mwCount=2000;
     const mwPos=new Float32Array(mwCount*3),mwCol=new Float32Array(mwCount*3),mwSiz=new Float32Array(mwCount);
     for(let i=0;i<mwCount;i++){
         const a=Math.random()*Math.PI*2;
@@ -680,207 +680,7 @@ function createGalaxyDustArm(config) {
     g.setAttribute('position',new THREE.BufferAttribute(pos,3));
     g.setAttribute('color',new THREE.BufferAttribute(col,3));
     g.setAttribute('size',new THREE.BufferAttribute(siz,1));
-    const m = new THREE.ShaderMaterial({
-        uniforms:{uTime:{value:0}},
-        vertexShader:`attribute float size; varying vec3 vC; varying float vA;
-            void main(){vec4 mv=modelViewMatrix*vec4(position,1.0);gl_PointSize=size*(100.0/-mv.z);gl_Position=projectionMatrix*mv;vC=color;vA=size;}`,
-        fragmentShader:`varying vec3 vC; varying float vA;
-            void main(){float d=length(gl_PointCoord-0.5)*2.0;float a=1.0-smoothstep(0.0,1.0,d);a=pow(a,2.2)*0.35;gl_FragColor=vec4(vC,a);}`,
-        transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,vertexColors:true,
-    });
-
-    const dust = new THREE.Points(g, m);
-    dust.position.set(center.x, center.y, center.z);
-    dust.userData = { rotSpeed: 0.01 + Math.random() * 0.03, type };
-    scene.add(dust);
-    state.galaxyDust.push(dust);
-    return dust;
-}
-
-function createAllGalaxies() {
-    // 唯一的宇宙中心之眼
-    createCentralEye();
-    // 统一螺旋星系尘埃（不再按朝代分星系）
-    createUnifiedSpiralDust();
-}
-
-// 星云尾翼 — 从螺旋臂延伸出的宇宙光翼
-function createNebulaWings() {
-    if (!state._nebulaWings) state._nebulaWings = [];
-    const wings = [
-        { angle: 0.3,  len: 35, count: 300, color: '#8866cc', spread: 6 },
-        { angle: 1.5,  len: 38, count: 320, color: '#4488cc', spread: 7 },
-        { angle: 2.8,  len: 32, count: 280, color: '#cc8844', spread: 5 },
-        { angle: 4.1,  len: 36, count: 310, color: '#44aa88', spread: 6 },
-        { angle: 5.4,  len: 34, count: 290, color: '#aa6688', spread: 5 },
-    ];
-
-    wings.forEach(cfg => {
-        const particles = [];
-        for (let i = 0; i < cfg.count; i++) {
-            const t = i / cfg.count;
-            const dist = 8 + t * cfg.len;
-            const spread = (1 - t) * cfg.spread * 0.5 + t * cfg.spread;
-            const angle = cfg.angle + (Math.random() - 0.5) * 0.8;
-            const r = dist + (Math.random() - 0.5) * spread;
-
-            const hex = cfg.color;
-            const tex = makePointTex(hex, 16);
-            const sprite = new THREE.Sprite(new THREE.SpriteMaterial({
-                map: tex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.3 + Math.random() * 0.3,
-            }));
-            const sz = 0.15 + (1 - t) * 0.35 + Math.random() * 0.2;
-            sprite.scale.set(sz, sz, 1);
-            sprite.position.set(
-                Math.cos(angle) * r,
-                (Math.random() - 0.5) * 3 * (1 - t * 0.6),
-                Math.sin(angle) * r
-            );
-            sprite.userData = {
-                baseX: sprite.position.x, baseY: sprite.position.y, baseZ: sprite.position.z,
-                angle, life: Math.random() * 10, speed: 0.3 + Math.random() * 0.6,
-                offset: Math.random() * Math.PI * 2, baseOpacity: sprite.material.opacity,
-            };
-            scene.add(sprite);
-            particles.push(sprite);
-        }
-        state._nebulaWings.push({ particles });
-    });
-    console.log('Nebula wings created');
-}
-
-// 统一螺旋尘埃
-function createUnifiedSpiralDust() {
-    const count = 6000;
-    const pos = new Float32Array(count*3), col = new Float32Array(count*3), siz = new Float32Array(count);
-    const arms = 5;
-    for (let i = 0; i < count; i++) {
-        const arm = i % arms;
-        const armAngle = (arm / arms) * Math.PI * 2;
-        const radius = 2 + Math.pow(Math.random(), 0.5) * 55;
-        const spiralAngle = radius * 0.35 + armAngle;
-        const scatter = (Math.random() - 0.5) * radius * 0.3;
-        pos[i*3] = Math.cos(spiralAngle) * radius + scatter * Math.cos(spiralAngle + Math.PI/2);
-        pos[i*3+1] = (Math.random() - 0.5) * radius * 0.08;
-        pos[i*3+2] = Math.sin(spiralAngle) * radius + scatter * Math.sin(spiralAngle + Math.PI/2);
-        // 银蓝→暖色渐变
-        const t = radius / 55;
-        col[i*3] = 0.25 + t * 0.35;
-        col[i*3+1] = 0.3 + t * 0.3;
-        col[i*3+2] = 0.55 - t * 0.25;
-        siz[i] = 0.02 + Math.random() * 0.08;
-    }
-    const g = new THREE.BufferGeometry();
-    g.setAttribute('position', new THREE.BufferAttribute(pos,3));
-    g.setAttribute('color', new THREE.BufferAttribute(col,3));
-    g.setAttribute('size', new THREE.BufferAttribute(siz,1));
-    const m = new THREE.ShaderMaterial({
-        uniforms:{uTime:{value:0}},
-        vertexShader:'attribute float size; varying vec3 vC; varying float vA; void main(){vec4 mv=modelViewMatrix*vec4(position,1.0);gl_PointSize=size*(100.0/-mv.z);gl_Position=projectionMatrix*mv;vC=color;vA=size;}',
-        fragmentShader:'varying vec3 vC; varying float vA; void main(){float d=length(gl_PointCoord-0.5)*2.0;float a=1.0-smoothstep(0.0,1.0,d);a=pow(a,2.0)*0.3;gl_FragColor=vec4(vC,a);}',
-        transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,vertexColors:true,
-    });
-    const dust = new THREE.Points(g,m);
-    dust.name = 'spiralDust';
-    dust.userData = { rotSpeed: 0.015 };
-    scene.add(dust);
-    state.galaxyDust.push(dust);
-}
-
-// ============================================
-// 5. 漂浮宇宙尘埃
-// ============================================
-function createFloatingDust() {
-    const count=2500;
-    const pos=new Float32Array(count*3),col=new Float32Array(count*3),vel=new Float32Array(count*3);
-    for(let i=0;i<count;i++){
-        const th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1),r=6+Math.random()*60;
-        pos[i*3]=r*Math.sin(ph)*Math.cos(th);pos[i*3+1]=r*Math.sin(ph)*Math.sin(th);pos[i*3+2]=r*Math.cos(ph);
-        const tint=Math.random();
-        col[i*3]=tint<0.3?0.5:tint<0.6?0.2:0.35;
-        col[i*3+1]=tint<0.3?0.4:tint<0.6?0.45:0.5;
-        col[i*3+2]=tint<0.3?0.6:tint<0.6?0.7:0.4;
-        vel[i*3]=(Math.random()-0.5)*0.008;vel[i*3+1]=(Math.random()-0.5)*0.008;vel[i*3+2]=(Math.random()-0.5)*0.008;
-    }
-    const g=new THREE.BufferGeometry();
-    g.setAttribute('position',new THREE.BufferAttribute(pos,3));
-    g.setAttribute('color',new THREE.BufferAttribute(col,3));
-    state.dustParticles=new THREE.Points(g,new THREE.PointsMaterial({
-        size:0.025,vertexColors:true,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true,opacity:0.3,
-    }));
-    scene.add(state.dustParticles);state.dustVelocities=vel;
-}
-
-// ============================================
-// 6. 人物星辰
-// ============================================
-// 合并主星+背景星为单个Points（一次GPU绘制）
-function createMergedNormalStars(figures) {
-    const mainCount = figures.length;
-    const bgCount = 25000; // 极小尺寸背景繁星
-    const total = mainCount + bgCount;
-    const pos = new Float32Array(total*3), col = new Float32Array(total*3);
-
-    // 主星
-    figures.forEach((f,i)=>{
-        const p = generateFigurePosition(f);
-        pos[i*3]=p.x; pos[i*3+1]=p.y; pos[i*3+2]=p.z;
-        const hex = FIELD_COLORS[f.field]||'#8b9dc3';
-        const c = new THREE.Color(hex);
-        col[i*3]=c.r*0.5; col[i*3+1]=c.g*0.5; col[i*3+2]=c.b*0.5;
-    });
-
-    // 背景繁星（极小低亮，均匀分布在球壳内）
-    for(let i=0;i<bgCount;i++){
-        const idx = mainCount + i;
-        const th=Math.random()*Math.PI*2, ph=Math.acos(2*Math.random()-1);
-        const r=3+Math.random()*55;
-        pos[idx*3]=r*Math.sin(ph)*Math.cos(th);
-        pos[idx*3+1]=r*Math.sin(ph)*Math.sin(th)*0.1;
-        pos[idx*3+2]=r*Math.cos(ph);
-        const b=0.06+Math.random()*0.18;
-        col[idx*3]=0.5*b; col[idx*3+1]=0.6*b; col[idx*3+2]=0.9*b;
-    }
-
-    // 标记主星（isMain=1）和背景星（isMain=0）
-    const isMainArr = new Float32Array(total);
-    for(let i=0;i<mainCount;i++)isMainArr[i]=1.0;
-    for(let i=mainCount;i<total;i++)isMainArr[i]=0.0;
-
-    const g = new THREE.BufferGeometry();
-    g.setAttribute('position', new THREE.BufferAttribute(pos,3));
-    g.setAttribute('color', new THREE.BufferAttribute(col,3));
-    g.setAttribute('isMain', new THREE.BufferAttribute(isMainArr,1));
-    const m = new THREE.ShaderMaterial({
-        uniforms: { uProgress: { value: 0 }, uTime: { value: 0 } },
-        vertexShader: `
-            uniform float uProgress; uniform float uTime;
-            attribute vec3 color; attribute float isMain;
-            varying vec3 vColor; varying float vIsMain;
-            void main(){
-                vec3 pos = position;
-                float dist = length(pos);
-                float factor = dist > 25.0 ? uProgress * 0.9 : uProgress * 0.3;
-                pos = mix(pos, vec3(0.0), factor);
-                vec4 mv = modelViewMatrix * vec4(pos, 1.0);
-                gl_PointSize = 0.25 * (200.0 / -mv.z);
-                gl_Position = projectionMatrix * mv;
-                vColor = color;
-                vIsMain = isMain;
-            }
-        `,
-        fragmentShader: `
-            varying vec3 vColor; varying float vIsMain;
-            void main(){
-                float d=length(gl_PointCoord-0.5)*2.0;
-                float a=1.0-smoothstep(0.0,1.0,d);
-                a=pow(a,1.3);
-                float alpha = vIsMain > 0.5 ? a*0.5 : a*0.25;
-                gl_FragColor=vec4(vColor,alpha);
-            }
-        `,
-        transparent:true, depthWrite:false, blending:THREE.AdditiveBlending,
-    });
+    const m = new THREE.PointsMaterial({size:0.22,vertexColors:true,blending:THREE.AdditiveBlending,depthWrite:false,transparent:true,opacity:0.45})
     const pts = new THREE.Points(g,m);
     pts.name='mergedStars';
     pts.userData = { figures, bgStartIdx: mainCount };
@@ -1372,7 +1172,7 @@ function buildScene() {
     createAllGalaxies();
     createCosmicDragon();
     createCosmicChars();
-    createNebulaWings();
+    
     // 分离高亮星和普通星
     const hlFigs=[], normFigs=[];
     HISTORICAL_FIGURES.forEach(f => {
@@ -2026,11 +1826,7 @@ function animate() {
     });
 
     // 合并星收缩动画（外围先收缩）
-    if(state._mergedStars && state._mergedStars.material.uniforms){
-        const prog = Math.sin(state.time * 0.15) * 0.5 + 0.5; // 0→1 缓慢循环
-        state._mergedStars.material.uniforms.uProgress.value = prog * 0.25;
-        state._mergedStars.material.uniforms.uTime.value = state.time;
-    }
+    
 
     // 背景星缓慢旋转
     if(state.bgStars){state.bgStars.rotation.y+=dt*0.003;state.bgStars.rotation.x+=dt*0.0008;}
