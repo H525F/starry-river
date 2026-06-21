@@ -59,6 +59,7 @@ controls.minDistance = 20; controls.maxDistance = 3200;
 controls.maxPolarAngle = Math.PI * 0.82; controls.target.set(0, 0, 0);
 controls.rotateSpeed = 0.3; controls.zoomSpeed = 0.6; controls.panSpeed = 0.4;
 controls.autoRotate = true; controls.autoRotateSpeed = 0.06;
+
 controls.update();
 
 scene.add(new THREE.AmbientLight(0x060618, 0.7));
@@ -125,7 +126,7 @@ function makePupilGradTex(innerColor, outerColor, size = 512) {
 // ============================================
 function createBackgroundStars() {
     // === 第1层：远景极密星场 (20000颗，5层深度) ===
-    const bgCount = 28000;
+    const bgCount = 12000;
     const bgPos = new Float32Array(bgCount * 3), bgCol = new Float32Array(bgCount * 3), bgSiz = new Float32Array(bgCount);
     const spectra = [
         [0.45,0.5,1.0],[0.55,0.65,1.0],[0.7,0.75,1.0],[0.88,0.9,1.0],
@@ -159,7 +160,7 @@ function createBackgroundStars() {
     state.bgStars=new THREE.Points(bgG,bgM);state.bgStars.name='bgStars';scene.add(state.bgStars);
 
     // === 第2层：壮丽银河带 (8000颗，沿盘面蜿蜒) ===
-    const mwCount=10000;
+    const mwCount=4000;
     const mwPos=new Float32Array(mwCount*3),mwCol=new Float32Array(mwCount*3),mwSiz=new Float32Array(mwCount);
     for(let i=0;i<mwCount;i++){
         const a=Math.random()*Math.PI*2;
@@ -237,33 +238,13 @@ function createNebulaCloud(center, spread, palette, count=2500, flattenY=0.35) {
 
 function createAllNebulae() {
     // 深紫蓝星云 — 左上
-    createNebulaCloud(new THREE.Vector3(-30,14,-38),35,[
-        [0.25,0.05,0.55],[0.18,0.03,0.5],[0.3,0.08,0.6],[0.15,0.02,0.45],[0.35,0.1,0.65]
-    ],3500,0.28);
-    // 青蓝亮星云 — 右
-    createNebulaCloud(new THREE.Vector3(28,-8,-35),30,[
-        [0.05,0.45,0.6],[0.03,0.4,0.55],[0.08,0.5,0.65],[0.02,0.35,0.5],[0.1,0.55,0.7]
-    ],3500,0.28);
-    // 暖金琥珀星云 — 中心偏下
-    createNebulaCloud(new THREE.Vector3(-3,-5,-48),40,[
-        [0.55,0.2,0.08],[0.5,0.15,0.05],[0.6,0.25,0.1],[0.45,0.12,0.03],[0.65,0.3,0.06]
-    ],4000,0.22);
-    // 紫罗兰星云 — 左侧远处
-    createNebulaCloud(new THREE.Vector3(-26,16,-42),28,[
-        [0.3,0.12,0.55],[0.25,0.08,0.5],[0.35,0.15,0.6],[0.2,0.06,0.45]
-    ],3000,0.28);
-    // 翠绿星云 — 右上
-    createNebulaCloud(new THREE.Vector3(22,14,-36),26,[
-        [0.04,0.5,0.4],[0.02,0.45,0.35],[0.06,0.55,0.45],[0.03,0.48,0.42]
-    ],3000,0.28);
-    // 深红暗星云 — 下方
-    createNebulaCloud(new THREE.Vector3(0,-14,-40),32,[
-        [0.4,0.06,0.02],[0.35,0.04,0.01],[0.45,0.08,0.03],[0.3,0.03,0.01]
-    ],3200,0.18);
-    // 亮蓝白星云 — 正后方深处
-    createNebulaCloud(new THREE.Vector3(0,4,-55),38,[
-        [0.4,0.5,0.7],[0.35,0.45,0.65],[0.45,0.55,0.75],[0.3,0.4,0.6]
-    ],3800,0.25);
+    createNebulaCloud(new THREE.Vector3(-30,14,-38),35,[[0.25,0.05,0.55],[0.18,0.03,0.5],[0.3,0.08,0.6],[0.15,0.02,0.45]],1500,0.28);
+    createNebulaCloud(new THREE.Vector3(28,-8,-35),30,[[0.05,0.45,0.6],[0.03,0.4,0.55],[0.08,0.5,0.65],[0.02,0.35,0.5]],1500,0.28);
+    createNebulaCloud(new THREE.Vector3(-3,-5,-48),40,[[0.55,0.2,0.08],[0.5,0.15,0.05],[0.6,0.25,0.1],[0.45,0.12,0.03]],1800,0.22);
+    createNebulaCloud(new THREE.Vector3(-26,16,-42),28,[[0.3,0.12,0.55],[0.25,0.08,0.5],[0.35,0.15,0.6],[0.2,0.06,0.45]],1200,0.28);
+    createNebulaCloud(new THREE.Vector3(22,14,-36),26,[[0.04,0.5,0.4],[0.02,0.45,0.35],[0.06,0.55,0.45],[0.03,0.48,0.42]],1200,0.28);
+    createNebulaCloud(new THREE.Vector3(0,-14,-40),32,[[0.4,0.06,0.02],[0.35,0.04,0.01],[0.45,0.08,0.03],[0.3,0.03,0.01]],1400,0.18);
+    createNebulaCloud(new THREE.Vector3(0,4,-55),38,[[0.4,0.5,0.7],[0.35,0.45,0.65],[0.45,0.55,0.75],[0.3,0.4,0.6]],1800,0.25);
 
     // === 暗尘埃带 (深暗粒子，非AdditiveBlending → 用低亮度模拟吸收) ===
     const darkCount=2000;
@@ -680,7 +661,7 @@ function createNebulaWings() {
 
 // 统一螺旋尘埃
 function createUnifiedSpiralDust() {
-    const count = 8000;
+    const count = 3000;
     const pos = new Float32Array(count*3), col = new Float32Array(count*3), siz = new Float32Array(count);
     const arms = 5;
     for (let i = 0; i < count; i++) {
@@ -743,7 +724,162 @@ function createFloatingDust() {
 // ============================================
 // 6. 人物星辰
 // ============================================
-function createFigureStar(){} function _unused_function makeLabel(text) {
+function createFigureStar(figure) {
+    const group = new THREE.Group();
+    const pos = generateFigurePosition(figure);
+    const hex = FIELD_COLORS[figure.field] || '#8b9dc3';
+    const color = new THREE.Color(hex);
+    const infl = figure.influence;
+
+    // === 2档亮度：高亮星 vs 普通星 ===
+    const isHighlight = infl >= 8;
+    let tier, coreSize, coreOpacity, dustCount, dustRadius, dustOpacity, hasCluster;
+    if (isHighlight) {
+        // 高亮星 — 大、亮、尘多、有星簇
+        tier = 1;
+        coreSize = 0.22 + infl * 0.03;
+        coreOpacity = 1.0;
+        dustCount = 60 + infl * 18;
+        dustRadius = 0.8 + infl * 0.22;
+        dustOpacity = 0.6;
+        hasCluster = true;
+    } else {
+        // 普通星 — 纯光点、无尘（性能优化）
+        tier = 0;
+        coreSize = 0.13;
+        coreOpacity = 0.45;
+        dustCount = 0;
+        dustRadius = 0;
+        dustOpacity = 0;
+        hasCluster = false;
+    }
+
+    // ===== 1. 中心光点 =====
+    const dotTex = makePointTex(hex);
+    const core = new THREE.Sprite(new THREE.SpriteMaterial({
+        map: dotTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: coreOpacity,
+    }));
+    core.scale.set(coreSize * 2.2, coreSize * 2.2, 1);
+    core.userData = { figureId: figure.id, type: 'core', tier };
+    core.name = 'core';
+    group.add(core);
+
+    // ===== 2. 径向梯度粒子星尘 =====
+    const dp = new Float32Array(dustCount * 3);
+    const dc = new Float32Array(dustCount * 3);
+    for (let i = 0; i < dustCount; i++) {
+        const th = Math.random() * Math.PI * 2;
+        const ph = Math.acos(2 * Math.random() - 1);
+        const r = dustRadius * Math.pow(Math.random(), 0.55);
+        dp[i*3] = r * Math.sin(ph) * Math.cos(th);
+        dp[i*3+1] = r * Math.sin(ph) * Math.sin(th);
+        dp[i*3+2] = r * Math.cos(ph);
+        const distRatio = r / dustRadius;
+        const brightness = (1 - distRatio) * 0.7 + 0.05;
+        dc[i*3] = color.r * brightness;
+        dc[i*3+1] = color.g * brightness;
+        dc[i*3+2] = color.b * brightness;
+    }
+    const dustGeom = new THREE.BufferGeometry();
+    dustGeom.setAttribute('position', new THREE.BufferAttribute(dp, 3));
+    dustGeom.setAttribute('color', new THREE.BufferAttribute(dc, 3));
+    const dustMat = new THREE.PointsMaterial({
+        size: isHighlight ? 0.05 : 0.02,
+        vertexColors: true, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: dustOpacity,
+    });
+    const dustCloud = new THREE.Points(dustGeom, dustMat);
+    dustCloud.name = 'dustCloud';
+    group.add(dustCloud);
+
+    // ===== 3. 簇拥星簇（仅第一档） =====
+    const clusterStars = [];
+    if (hasCluster) {
+        const clusterCount = 4 + infl;
+        for (let i = 0; i < clusterCount; i++) {
+            const orbitR = dustRadius * (0.5 + Math.random() * 0.9);
+            const orbitA = Math.random() * Math.PI * 2;
+            const sx = orbitR * Math.cos(orbitA);
+            const sy = (Math.random() - 0.5) * dustRadius * 0.7;
+            const sz = orbitR * Math.sin(orbitA);
+            const subHex = '#' + [
+                Math.min(255, Math.floor(color.r * 255 * (0.5 + Math.random() * 0.5))),
+                Math.min(255, Math.floor(color.g * 255 * (0.5 + Math.random() * 0.5))),
+                Math.min(255, Math.floor(color.b * 255 * (0.5 + Math.random() * 0.5))),
+            ].map(v => v.toString(16).padStart(2, '0')).join('');
+            const subTex = makePointTex(subHex, 32);
+            const subStar = new THREE.Sprite(new THREE.SpriteMaterial({
+                map: subTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.35 + Math.random() * 0.35,
+            }));
+            const ss = 0.03 + Math.random() * 0.08;
+            subStar.scale.set(ss, ss, 1);
+            subStar.position.set(sx, sy, sz);
+            subStar.userData = {
+                type: 'clusterStar', orbitR, orbitA,
+                baseX: sx, baseY: sy, baseZ: sz,
+                phase: Math.random() * Math.PI * 2, speed: 0.15 + Math.random() * 0.5,
+            };
+            subStar.name = 'clusterStar';
+            group.add(subStar);
+            clusterStars.push(subStar);
+        }
+    }
+
+    // ===== 4. 悬浮名称 =====
+    const label = makeLabel(figure.name);
+    label.visible = false;
+    label.position.y = dustRadius + 0.35;
+    label.name = 'label';
+    group.add(label);
+
+    // ===== 5. 事迹暗星（仅高亮星Tier1，影响力≥8） =====
+    const achievementStars = [];
+    const achievementLines = [];
+    if (isHighlight && figure.achievements && figure.achievements.length > 0) {
+        const achCount = figure.achievements.length;
+        const achRadius = dustRadius * 3.5;
+        figure.achievements.forEach((ach, idx) => {
+            // 均匀分布在环绕轨道上
+            const angle = (idx / achCount) * Math.PI * 2;
+            const ax = Math.cos(angle) * achRadius;
+            const ay = (Math.random() - 0.5) * dustRadius * 1.5;
+            const az = Math.sin(angle) * achRadius;
+
+            // 暗星（极小的低亮光点）
+            const achTex = makePointTex(hex, 16);
+            const achStar = new THREE.Sprite(new THREE.SpriteMaterial({
+                map: achTex, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.4,
+            }));
+            achStar.scale.set(0.12, 0.12, 1);
+            achStar.position.set(ax, ay, az);
+            achStar.visible = false;
+            achStar.userData = { type: 'achStar', achTitle: typeof ach === 'string' ? ach : ach.title || ach, idx };
+            achStar.name = 'achStar';
+            group.add(achStar);
+            achievementStars.push(achStar);
+
+            // 连接光线（高亮星→事迹暗星）
+            const linePts = [new THREE.Vector3(0, 0, 0), new THREE.Vector3(ax, ay, az)];
+            const lineGeom = new THREE.BufferGeometry().setFromPoints(linePts);
+            const lineMat = new THREE.LineBasicMaterial({
+                color: color, transparent: true, opacity: 0.25, depthWrite: false, blending: THREE.AdditiveBlending,
+            });
+            const line = new THREE.Line(lineGeom, lineMat);
+            line.visible = false;
+            line.userData = { type: 'achLine', idx };
+            line.name = 'achLine';
+            group.add(line);
+            achievementLines.push(line);
+        });
+    }
+
+    group.position.set(pos.x, pos.y, pos.z);
+    scene.add(group);
+    const data = { group, core, dustCloud, label, figure, clusterStars, isMajor: hasCluster, dustRadius, tier, achievementStars, achievementLines };
+    state.starMeshes.set(figure.id, data);
+    return data;
+}
+
+function makeLabel(text) {
     const c=document.createElement('canvas');c.width=512;c.height=128;
     const ctx=c.getContext('2d');
     ctx.font='bold 32px "Noto Serif SC","SimSun",serif';
@@ -1063,7 +1199,62 @@ function createCosmicChars() {
 // ============================================
 // 构建场景
 // ============================================
-function buildScene() {createSingleGalaxy();RELATIONS.forEach(r => { const l = createConnection(r); if (l) state.connectionLines.push(l); });
+function buildGalaxy() {
+    var total = HISTORICAL_FIGURES.length;
+    var bgExtra = 25000;
+    var allCount = total + bgExtra;
+    var positions = new Float32Array(allCount * 3);
+    var colors = new Float32Array(allCount * 3);
+    var sizes = new Float32Array(allCount);
+
+    for (var i = 0; i < total; i++) {
+        var item = HISTORICAL_FIGURES[i];
+        var p = generateFigurePosition(item);
+        positions[i*3] = p.x;
+        positions[i*3+1] = p.y;
+        positions[i*3+2] = p.z;
+        var hex = FIELD_COLORS[item.field] || "#8b9dc3";
+        var c = new THREE.Color(hex);
+        colors[i*3] = c.r;
+        colors[i*3+1] = c.g;
+        colors[i*3+2] = c.b;
+        sizes[i] = item.influence >= 8 ? 0.55 : 0.25;
+    }
+
+    for (var i = total; i < allCount; i++) {
+        var th = Math.random() * Math.PI * 2;
+        var ph = Math.acos(2 * Math.random() - 1);
+        var r = 3 + Math.random() * 55;
+        positions[i*3] = r * Math.sin(ph) * Math.cos(th);
+        positions[i*3+1] = r * Math.sin(ph) * Math.sin(th) * 0.06;
+        positions[i*3+2] = r * Math.cos(ph);
+        var b = 0.04 + Math.random() * 0.12;
+        colors[i*3] = 0.5 * b;
+        colors[i*3+1] = 0.6 * b;
+        colors[i*3+2] = 0.9 * b;
+        sizes[i] = 0.08;
+    }
+
+    var geo = new THREE.BufferGeometry();
+    geo.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+    geo.setAttribute("color", new THREE.BufferAttribute(colors, 3));
+    geo.setAttribute("size", new THREE.BufferAttribute(sizes, 1));
+
+    var pointMat = new THREE.PointsMaterial({
+        size: 0.22, vertexColors: true, sizeAttenuation: true,
+        blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0.55
+    });
+
+    var galaxy = new THREE.Points(geo, pointMat);
+    galaxy.name = "galaxyStars";
+    galaxy.userData = { figures: HISTORICAL_FIGURES, bgStart: total };
+    scene.add(galaxy);
+    state._allStars = galaxy;
+    createCentralEye();
+}
+
+function buildScene(){buildGalaxy();
+RELATIONS.forEach(r => { const l = createConnection(r); if (l) state.connectionLines.push(l); });
 }
 
 // ============================================
@@ -1724,22 +1915,7 @@ function animate() {
         });
     }
 
-    // === 背景星动态辗转运动 ===
-    if (state.bgStars && state.bgStars.geometry) {
-        const posArr = state.bgStars.geometry.attributes.position.array;
-        if (!state._bgBasePos) {
-            state._bgBasePos = new Float32Array(posArr);
-        }
-        const base = state._bgBasePos;
-        for (let i = 0; i < Math.min(posArr.length, 30000); i += 3) {
-            const wave = Math.sin(state.time * 0.3 + base[i] * 0.05) * 0.4;
-            const wave2 = Math.cos(state.time * 0.25 + base[i+2] * 0.05) * 0.3;
-            posArr[i] = base[i] + wave;
-            posArr[i+1] = base[i+1] + wave2 * 0.5;
-            posArr[i+2] = base[i+2] + wave * 0.3;
-        }
-        state.bgStars.geometry.attributes.position.needsUpdate = true;
-    }
+    // 背景星动态辗转（已禁用-性能优化）
 
     // 漂浮尘埃
     if (state.dustParticles && state.dustVelocities) {
