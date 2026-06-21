@@ -1,0 +1,2361 @@
+[
+  {
+    "id": "huangdi",
+    "name": "黄帝",
+    "dynasty": "上古",
+    "field": "政治帝王",
+    "influence": 99,
+    "lifespan": "公元前2717—前2599年",
+    "bio": "华夏人文始祖，统一中原各大部落，奠定华夏文明根基。",
+    "achievements": [
+      "统一部落联盟",
+      "开创早期礼乐制度",
+      "发明衣冠、舟车"
+    ],
+    "relations": [
+      {
+        "target": "yandi",
+        "type": "同盟",
+        "desc": "炎黄结盟"
+      }
+    ]
+  },
+  {
+    "id": "yandi",
+    "name": "炎帝",
+    "dynasty": "上古",
+    "field": "政治帝王",
+    "influence": 98,
+    "lifespan": "上古时期",
+    "bio": "神农氏，农耕与医药文明的开创者。",
+    "achievements": [
+      "尝百草开创医药",
+      "培育五谷发展农耕",
+      "烧制陶器"
+    ],
+    "relations": [
+      {
+        "target": "huangdi",
+        "type": "同盟",
+        "desc": "炎黄二帝"
+      }
+    ]
+  },
+  {
+    "id": "yao",
+    "name": "尧",
+    "dynasty": "上古",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "上古时期",
+    "bio": "上古贤君，开创禅让制，治理天下井井有条。",
+    "achievements": [
+      "推行禅让制度",
+      "制定四时历法",
+      "完善部落治理体系"
+    ],
+    "relations": [
+      {
+        "target": "shun",
+        "type": "禅让",
+        "desc": "传位于舜"
+      }
+    ]
+  },
+  {
+    "id": "shun",
+    "name": "舜",
+    "dynasty": "上古",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "上古时期",
+    "bio": "上古圣王，整顿百官，划定九州疆域。",
+    "achievements": [
+      "设立百官分管政务",
+      "划定九州",
+      "禅位于大禹"
+    ],
+    "relations": [
+      {
+        "target": "yu",
+        "type": "禅让",
+        "desc": "传位于大禹"
+      }
+    ]
+  },
+  {
+    "id": "yu",
+    "name": "大禹",
+    "dynasty": "上古",
+    "field": "政治帝王",
+    "influence": 98,
+    "lifespan": "公元前2081—前1978年",
+    "bio": "夏朝开国君主，千古治水英雄。",
+    "achievements": [
+      "平定全国水患",
+      "建立夏朝",
+      "划分九州版图"
+    ],
+    "relations": []
+  },
+  {
+    "id": "shangtang",
+    "name": "商汤",
+    "dynasty": "夏商",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "公元前1670—前1587年",
+    "bio": "商朝开国君主，推翻夏桀暴政。",
+    "achievements": [
+      "灭夏建商",
+      "轻徭薄赋安抚百姓",
+      "广纳贤臣"
+    ],
+    "relations": []
+  },
+  {
+    "id": "ji chang",
+    "name": "周文王姬昌",
+    "dynasty": "商周",
+    "field": "政治帝王",
+    "influence": 96,
+    "lifespan": "公元前1152—前1056年",
+    "bio": "周朝奠基人，推演《周易》。",
+    "achievements": [
+      "广揽人才",
+      "推演六十四卦",
+      "积蓄国力为伐商铺路"
+    ],
+    "relations": [
+      {
+        "target": "ji fa",
+        "type": "父子",
+        "desc": "武王之父"
+      }
+    ]
+  },
+  {
+    "id": "ji fa",
+    "name": "周武王姬发",
+    "dynasty": "商周",
+    "field": "政治帝王",
+    "influence": 96,
+    "lifespan": "公元前1087—前1043年",
+    "bio": "西周开国天子，牧野一战灭商。",
+    "achievements": [
+      "牧野伐纣",
+      "建立西周王朝",
+      "分封天下诸侯"
+    ],
+    "relations": [
+      {
+        "target": "jiang taigong",
+        "type": "君臣",
+        "desc": "重用姜子牙"
+      }
+    ]
+  },
+  {
+    "id": "jiang taigong",
+    "name": "姜尚（姜子牙）",
+    "dynasty": "商周",
+    "field": "军事武将",
+    "influence": 97,
+    "lifespan": "公元前1156—前1017年",
+    "bio": "兵家鼻祖，西周开国第一功臣。",
+    "achievements": [
+      "辅佐武王灭商",
+      "著兵书《六韬》",
+      "开创齐国基业"
+    ],
+    "relations": [
+      {
+        "target": "ji fa",
+        "type": "君臣",
+        "desc": "武王军师"
+      }
+    ]
+  },
+  {
+    "id": "zhou gong",
+    "name": "周公姬旦",
+    "dynasty": "西周",
+    "field": "思想文化",
+    "influence": 96,
+    "lifespan": "西周初年",
+    "bio": "礼乐文明的缔造者，儒学先驱。",
+    "achievements": [
+      "制礼作乐",
+      "平定三监之乱",
+      "奠定周代礼制体系"
+    ],
+    "relations": []
+  },
+  {
+    "id": "guanzhong",
+    "name": "管仲",
+    "dynasty": "春秋战国",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "公元前723—前645年",
+    "bio": "春秋第一名相，辅佐齐桓公成就霸业。",
+    "achievements": [
+      "尊王攘夷",
+      "盐铁专营",
+      "成就齐国春秋首霸"
+    ],
+    "relations": [
+      {
+        "target": "huan gong qi",
+        "type": "君臣",
+        "desc": "齐桓公辅臣"
+      }
+    ]
+  },
+  {
+    "id": "huan gong qi",
+    "name": "齐桓公",
+    "dynasty": "春秋战国",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "公元前716—前643年",
+    "bio": "春秋五霸之首，九合诸侯，一匡天下。",
+    "achievements": [
+      "春秋首霸",
+      "会盟诸侯",
+      "抵御外族入侵"
+    ],
+    "relations": [
+      {
+        "target": "guanzhong",
+        "type": "君臣",
+        "desc": "任用管仲治国"
+      }
+    ]
+  },
+  {
+    "id": "yuezi",
+    "name": "乐毅",
+    "dynasty": "春秋战国",
+    "field": "军事武将",
+    "influence": 92,
+    "lifespan": "战国中期",
+    "bio": "战国名将，连下齐国七十余城。",
+    "achievements": [
+      "五国伐齐",
+      "大破齐国主力",
+      "一代兵法名将"
+    ],
+    "relations": []
+  },
+  {
+    "id": "sunwu",
+    "name": "孙武",
+    "dynasty": "春秋战国",
+    "field": "军事武将",
+    "influence": 98,
+    "lifespan": "公元前545—前470年",
+    "bio": "兵圣，东方兵家开创者。",
+    "achievements": [
+      "著《孙子兵法》",
+      "练兵破楚",
+      "兵家始祖"
+    ],
+    "relations": []
+  },
+  {
+    "id": "sunbin",
+    "name": "孙膑",
+    "dynasty": "春秋战国",
+    "field": "军事武将",
+    "influence": 94,
+    "lifespan": "战国时期",
+    "bio": "兵家代表人物，围魏救赵之计的设计者。",
+    "achievements": [
+      "桂陵之战",
+      "马陵之战",
+      "著《孙膑兵法》"
+    ],
+    "relations": [
+      {
+        "target": "pangjuan",
+        "type": "敌对",
+        "desc": "同门相争"
+      }
+    ]
+  },
+  {
+    "id": "baiqi",
+    "name": "白起",
+    "dynasty": "春秋战国",
+    "field": "军事武将",
+    "influence": 95,
+    "lifespan": "？—公元前257年",
+    "bio": "战国杀神，战国四大名将之首。",
+    "achievements": [
+      "伊阙破韩魏",
+      "长平败赵军",
+      "重创六国兵力"
+    ],
+    "relations": []
+  },
+  {
+    "id": "lianpo",
+    "name": "廉颇",
+    "dynasty": "春秋战国",
+    "field": "军事武将",
+    "influence": 93,
+    "lifespan": "公元前327—前243年",
+    "bio": "赵国名将，负荆请罪流传千古。",
+    "achievements": [
+      "多次击败齐魏",
+      "固守赵国北疆",
+      "将相和典故"
+    ],
+    "relations": [
+      {
+        "target": "linxiangru",
+        "type": "同僚",
+        "desc": "将相和睦"
+      }
+    ]
+  },
+  {
+    "id": "linxiangru",
+    "name": "蔺相如",
+    "dynasty": "春秋战国",
+    "field": "政治帝王",
+    "influence": 92,
+    "lifespan": "战国后期",
+    "bio": "赵国上卿，完璧归赵。",
+    "achievements": [
+      "完璧归赵",
+      "渑池会保全赵国尊严",
+      "促成将相和"
+    ],
+    "relations": [
+      {
+        "target": "lianpo",
+        "type": "同僚",
+        "desc": "文臣武将同心"
+      }
+    ]
+  },
+  {
+    "id": "wangjian",
+    "name": "王翦",
+    "dynasty": "春秋战国",
+    "field": "军事武将",
+    "influence": 94,
+    "lifespan": "战国末期",
+    "bio": "秦国名将，扫平六国的核心统帅。",
+    "achievements": [
+      "灭赵、燕、楚三国",
+      "辅佐秦始皇一统天下"
+    ],
+    "relations": []
+  },
+  {
+    "id": "qinxiaogong",
+    "name": "秦孝公",
+    "dynasty": "春秋战国",
+    "field": "政治帝王",
+    "influence": 93,
+    "lifespan": "公元前381—前338年",
+    "bio": "任用商鞅变法，秦国自此崛起。",
+    "achievements": [
+      "发布求贤令",
+      "支持商鞅变法",
+      "奠定秦国强国根基"
+    ],
+    "relations": [
+      {
+        "target": "shangyang",
+        "type": "君臣",
+        "desc": "力挺变法"
+      }
+    ]
+  },
+  {
+    "id": "shangyang",
+    "name": "商鞅",
+    "dynasty": "春秋战国",
+    "field": "政治帝王",
+    "influence": 94,
+    "lifespan": "公元前390—前338年",
+    "bio": "法家改革先驱，秦国变法总设计师。",
+    "achievements": [
+      "商鞅变法",
+      "废除井田制",
+      "军功爵制强兵富国"
+    ],
+    "relations": [
+      {
+        "target": "qinxiaogong",
+        "type": "君臣",
+        "desc": "变法君臣"
+      }
+    ]
+  },
+  {
+    "id": "confucius",
+    "name": "孔子",
+    "dynasty": "春秋战国",
+    "field": "思想文化",
+    "influence": 99,
+    "lifespan": "公元前551—前479年",
+    "bio": "至圣先师，儒家学派创始人。",
+    "achievements": [
+      "创立儒学",
+      "兴办私学",
+      "整理六经典籍"
+    ],
+    "relations": []
+  },
+  {
+    "id": "laozi",
+    "name": "老子",
+    "dynasty": "春秋战国",
+    "field": "思想文化",
+    "influence": 99,
+    "lifespan": "春秋时期",
+    "bio": "道家鼻祖，著《道德经》。",
+    "achievements": [
+      "开创道家思想",
+      "写下五千言道德经",
+      "无为而治思想源头"
+    ],
+    "relations": []
+  },
+  {
+    "id": "mengzi",
+    "name": "孟子",
+    "dynasty": "春秋战国",
+    "field": "思想文化",
+    "influence": 97,
+    "lifespan": "公元前372—前289年",
+    "bio": "亚圣，儒家思想集大成者。",
+    "achievements": [
+      "性善论",
+      "民贵君轻",
+      "著《孟子》七篇"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhuangzi",
+    "name": "庄子",
+    "dynasty": "春秋战国",
+    "field": "思想文化",
+    "influence": 96,
+    "lifespan": "公元前369—前286年",
+    "bio": "道家思想代表，文风浪漫恣肆。",
+    "achievements": [
+      "逍遥游思想",
+      "齐物论",
+      "浪漫哲学散文"
+    ],
+    "relations": []
+  },
+  {
+    "id": "hanfeizi",
+    "name": "韩非",
+    "dynasty": "春秋战国",
+    "field": "思想文化",
+    "influence": 94,
+    "lifespan": "公元前280—前233年",
+    "bio": "法家思想集大成者。",
+    "achievements": [
+      "集法、术、势三派",
+      "君主专制理论",
+      "影响秦朝制度"
+    ],
+    "relations": []
+  },
+  {
+    "id": "mozi",
+    "name": "墨子",
+    "dynasty": "春秋战国",
+    "field": "思想文化",
+    "influence": 95,
+    "lifespan": "公元前468—前376年",
+    "bio": "墨家学派创始人，倡导兼爱非攻。",
+    "achievements": [
+      "兼爱非攻",
+      "墨家守城术",
+      "古代科学探索"
+    ],
+    "relations": []
+  },
+  {
+    "id": "quyuan",
+    "name": "屈原",
+    "dynasty": "春秋战国",
+    "field": "文学",
+    "influence": 96,
+    "lifespan": "公元前340—前278年",
+    "bio": "楚辞开创者，伟大爱国诗人。",
+    "achievements": [
+      "创作《离骚》",
+      "开创楚辞文体",
+      "端午节纪念人物"
+    ],
+    "relations": []
+  },
+  {
+    "id": "luban",
+    "name": "鲁班",
+    "dynasty": "春秋战国",
+    "field": "科技工艺",
+    "influence": 92,
+    "lifespan": "公元前507—前444年",
+    "bio": "土木工匠祖师，古代发明家。",
+    "achievements": [
+      "木工器具革新",
+      "云梯、木鸟发明",
+      "工匠行业始祖"
+    ],
+    "relations": []
+  },
+  {
+    "id": "bianque",
+    "name": "扁鹊",
+    "dynasty": "春秋战国",
+    "field": "科技工艺",
+    "influence": 93,
+    "lifespan": "公元前407—前310年",
+    "bio": "华夏医祖，望闻问切四诊法创立人。",
+    "achievements": [
+      "创立四诊法",
+      "各科医学分科",
+      "先秦医学奠基人"
+    ],
+    "relations": []
+  },
+  {
+    "id": "qinshihuang",
+    "name": "秦始皇嬴政",
+    "dynasty": "秦",
+    "field": "政治帝王",
+    "influence": 99,
+    "lifespan": "公元前259—前210年",
+    "bio": "中国第一位大一统皇帝，奠定两千多年封建政治格局。",
+    "achievements": [
+      "横扫六国一统天下",
+      "郡县制",
+      "统一文字、度量衡、货币",
+      "修筑万里长城"
+    ],
+    "relations": []
+  },
+  {
+    "id": "lishi",
+    "name": "李斯",
+    "dynasty": "秦",
+    "field": "政治帝王",
+    "influence": 94,
+    "lifespan": "公元前284—前208年",
+    "bio": "秦朝丞相，大一统制度的设计者。",
+    "achievements": [
+      "辅佐始皇统一制度",
+      "推行小篆文字",
+      "完善中央集权体系"
+    ],
+    "relations": [
+      {
+        "target": "qinshihuang",
+        "type": "君臣",
+        "desc": "始皇首席辅臣"
+      }
+    ]
+  },
+  {
+    "id": "mengtian",
+    "name": "蒙恬",
+    "dynasty": "秦",
+    "field": "军事武将",
+    "influence": 93,
+    "lifespan": "？—公元前210年",
+    "bio": "秦朝名将，北击匈奴，修筑长城。",
+    "achievements": [
+      "收复河套草原",
+      "修建长城防线",
+      "改良毛笔"
+    ],
+    "relations": []
+  },
+  {
+    "id": "liubang",
+    "name": "汉高祖刘邦",
+    "dynasty": "西汉",
+    "field": "政治帝王",
+    "influence": 98,
+    "lifespan": "公元前256—前195年",
+    "bio": "大汉开国皇帝，布衣出身平定天下。",
+    "achievements": [
+      "推翻秦朝",
+      "击败项羽建立汉朝",
+      "休养生息安定民生"
+    ],
+    "relations": [
+      {
+        "target": "zhangliang",
+        "type": "君臣",
+        "desc": "谋臣张良"
+      },
+      {
+        "target": "xiaohe",
+        "type": "君臣",
+        "desc": "丞相萧何"
+      },
+      {
+        "target": "hanxin",
+        "type": "君臣",
+        "desc": "大将军韩信"
+      }
+    ]
+  },
+  {
+    "id": "xiangyu",
+    "name": "项羽",
+    "dynasty": "秦末",
+    "field": "军事武将",
+    "influence": 97,
+    "lifespan": "公元前232—前202年",
+    "bio": "西楚霸王，千古第一猛将。",
+    "achievements": [
+      "巨鹿之战破秦军主力",
+      "称霸诸侯",
+      "楚汉争霸"
+    ],
+    "relations": [
+      {
+        "target": "liubang",
+        "type": "敌对",
+        "desc": "楚汉相争对手"
+      }
+    ]
+  },
+  {
+    "id": "zhangliang",
+    "name": "张良",
+    "dynasty": "西汉",
+    "field": "政治帝王",
+    "influence": 96,
+    "lifespan": "公元前250—前186年",
+    "bio": "汉初三杰之一，顶级谋略家。",
+    "achievements": [
+      "鸿门宴解围",
+      "定下楚汉战略",
+      "功成身退保全自身"
+    ],
+    "relations": [
+      {
+        "target": "liubang",
+        "type": "君臣",
+        "desc": "刘邦首席谋士"
+      }
+    ]
+  },
+  {
+    "id": "xiaohe",
+    "name": "萧何",
+    "dynasty": "西汉",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "公元前257—前193年",
+    "bio": "西汉开国丞相，后勤治国第一人。",
+    "achievements": [
+      "镇守关中保障粮草",
+      "制定汉律九章",
+      "举荐韩信"
+    ],
+    "relations": [
+      {
+        "target": "liubang",
+        "type": "君臣",
+        "desc": "开国首功之臣"
+      }
+    ]
+  },
+  {
+    "id": "hanxin",
+    "name": "韩信",
+    "dynasty": "西汉",
+    "field": "军事武将",
+    "influence": 96,
+    "lifespan": "公元前231—前196年",
+    "bio": "兵仙，楚汉战争军事统帅。",
+    "achievements": [
+      "暗度陈仓",
+      "背水一战",
+      "十面埋伏合围项羽"
+    ],
+    "relations": [
+      {
+        "target": "liubang",
+        "type": "君臣",
+        "desc": "汉军最高统帅"
+      }
+    ]
+  },
+  {
+    "id": "wendi",
+    "name": "汉文帝刘恒",
+    "dynasty": "西汉",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "公元前203—前157年",
+    "bio": "文景之治开创者，仁政明君。",
+    "achievements": [
+      "轻徭薄赋",
+      "废除肉刑",
+      "积蓄国力开创盛世"
+    ],
+    "relations": []
+  },
+  {
+    "id": "jingdi",
+    "name": "汉景帝刘启",
+    "dynasty": "西汉",
+    "field": "政治帝王",
+    "influence": 94,
+    "lifespan": "公元前188—前141年",
+    "bio": "延续休养生息，平定七国之乱。",
+    "achievements": [
+      "平定诸侯叛乱",
+      "延续文景盛世",
+      "为汉武盛世打下基础"
+    ],
+    "relations": []
+  },
+  {
+    "id": "hanwudi",
+    "name": "汉武帝刘彻",
+    "dynasty": "西汉",
+    "field": "政治帝王",
+    "influence": 98,
+    "lifespan": "公元前156—前87年",
+    "bio": "雄才大略，开疆拓土，独尊儒术。",
+    "achievements": [
+      "北击匈奴",
+      "开辟丝绸之路",
+      "独尊儒术统一思想",
+      "开拓西域疆域"
+    ],
+    "relations": [
+      {
+        "target": "weiqing",
+        "type": "君臣",
+        "desc": "重用卫青北伐匈奴"
+      },
+      {
+        "target": "huoqubing",
+        "type": "君臣",
+        "desc": "提拔霍去病远征漠北"
+      }
+    ]
+  },
+  {
+    "id": "weiqing",
+    "name": "卫青",
+    "dynasty": "西汉",
+    "field": "军事武将",
+    "influence": 95,
+    "lifespan": "？—公元前106年",
+    "bio": "西汉大将军，抗击匈奴名将。",
+    "achievements": [
+      "龙城大捷",
+      "收复河套",
+      "漠北大破单于主力"
+    ],
+    "relations": [
+      {
+        "target": "hanwudi",
+        "type": "君臣",
+        "desc": "武帝北伐统帅"
+      }
+    ]
+  },
+  {
+    "id": "huoqubing",
+    "name": "霍去病",
+    "dynasty": "西汉",
+    "field": "军事武将",
+    "influence": 96,
+    "lifespan": "公元前140—前117年",
+    "bio": "少年战神，封狼居胥。",
+    "achievements": [
+      "长途奔袭漠北",
+      "封狼居胥",
+      "打通河西走廊"
+    ],
+    "relations": [
+      {
+        "target": "weiqing",
+        "type": "亲属同僚",
+        "desc": "卫青外甥"
+      }
+    ]
+  },
+  {
+    "id": "zhangqian",
+    "name": "张骞",
+    "dynasty": "西汉",
+    "field": "外交",
+    "influence": 93,
+    "lifespan": "？—公元前114年",
+    "bio": "丝绸之路开拓者，出使西域。",
+    "achievements": [
+      "两次出使西域",
+      "打通东西方贸易通道",
+      "引进西域物产"
+    ],
+    "relations": []
+  },
+  {
+    "id": "simaqian",
+    "name": "司马迁",
+    "dynasty": "西汉",
+    "field": "文学",
+    "influence": 97,
+    "lifespan": "公元前145—前90年",
+    "bio": "史学鼻祖，写下第一部纪传体通史。",
+    "achievements": [
+      "编撰《史记》",
+      "开创正史体例",
+      "梳理上古至西汉历史"
+    ],
+    "relations": []
+  },
+  {
+    "id": "dongzhongshu",
+    "name": "董仲舒",
+    "dynasty": "西汉",
+    "field": "思想文化",
+    "influence": 94,
+    "lifespan": "公元前179—前104年",
+    "bio": "儒学大儒，推动独尊儒术。",
+    "achievements": [
+      "天人感应学说",
+      "罢黜百家独尊儒术",
+      "改造汉代儒学"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wangmang",
+    "name": "王莽",
+    "dynasty": "新朝",
+    "field": "政治帝王",
+    "influence": 90,
+    "lifespan": "公元前45—公元23年",
+    "bio": "篡汉建立新朝，推行超前改革。",
+    "achievements": [
+      "推行土地国有改革",
+      "短暂代汉立国"
+    ],
+    "relations": []
+  },
+  {
+    "id": "liuxiu",
+    "name": "汉光武帝刘秀",
+    "dynasty": "东汉",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "公元前5—公元57年",
+    "bio": "东汉开国皇帝，史上最完美帝王。",
+    "achievements": [
+      "起兵平定乱世",
+      "建立东汉王朝",
+      "光武中兴安定天下"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhangheng",
+    "name": "张衡",
+    "dynasty": "东汉",
+    "field": "科技工艺",
+    "influence": 93,
+    "lifespan": "78—139年",
+    "bio": "东汉大科学家，天文机械奇才。",
+    "achievements": [
+      "发明地动仪",
+      "浑天仪观测星空",
+      "算出圆周率近似值"
+    ],
+    "relations": []
+  },
+  {
+    "id": "cailun",
+    "name": "蔡伦",
+    "dynasty": "东汉",
+    "field": "科技工艺",
+    "influence": 95,
+    "lifespan": "61—121年",
+    "bio": "造纸术改良者。",
+    "achievements": [
+      "改进造纸工艺",
+      "造出廉价实用的纸张",
+      "推动文明传播"
+    ],
+    "relations": []
+  },
+  {
+    "id": "caocao",
+    "name": "曹操",
+    "dynasty": "三国",
+    "field": "政治帝王",
+    "influence": 98,
+    "lifespan": "155—220年",
+    "bio": "曹魏奠基人，政治家、军事家、文学家。",
+    "achievements": [
+      "统一北方中原",
+      "推行屯田制",
+      "开创建安文学"
+    ],
+    "relations": [
+      {
+        "target": "liubei",
+        "type": "敌对",
+        "desc": "群雄争霸对手"
+      },
+      {
+        "target": "sunquan",
+        "type": "敌对",
+        "desc": "赤壁交战双方"
+      }
+    ]
+  },
+  {
+    "id": "liubei",
+    "name": "刘备",
+    "dynasty": "三国",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "161—223年",
+    "bio": "蜀汉开国皇帝，仁德君主。",
+    "achievements": [
+      "建立蜀汉政权",
+      "三顾茅庐",
+      "联吴抗曹三分天下"
+    ],
+    "relations": [
+      {
+        "target": "zhugeliang",
+        "type": "君臣",
+        "desc": "托孤丞相"
+      },
+      {
+        "target": "caocao",
+        "type": "敌对",
+        "desc": "争夺天下"
+      }
+    ]
+  },
+  {
+    "id": "sunquan",
+    "name": "孙权",
+    "dynasty": "三国",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "182—252年",
+    "bio": "东吴开国君主，执掌江东基业。",
+    "achievements": [
+      "稳固江东",
+      "赤壁大破曹军",
+      "派遣船队抵达夷洲"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhugeliang",
+    "name": "诸葛亮",
+    "dynasty": "三国",
+    "field": "军事武将",
+    "influence": 98,
+    "lifespan": "181—234年",
+    "bio": "蜀汉丞相，千古忠臣与智者典范。",
+    "achievements": [
+      "隆中定策",
+      "治理巴蜀",
+      "五次北伐中原",
+      "《出师表》传世"
+    ],
+    "relations": [
+      {
+        "target": "liubei",
+        "type": "君臣",
+        "desc": "先主托孤重臣"
+      }
+    ]
+  },
+  {
+    "id": "guanyu",
+    "name": "关羽",
+    "dynasty": "三国",
+    "field": "军事武将",
+    "influence": 97,
+    "lifespan": "？—220年",
+    "bio": "武圣，忠义武将的代表人物。",
+    "achievements": [
+      "水淹七军威震华夏",
+      "忠义千秋，后世尊为关帝"
+    ],
+    "relations": [
+      {
+        "target": "liubei",
+        "type": "兄弟",
+        "desc": "桃园结义"
+      },
+      {
+        "target": "zhangfei",
+        "type": "兄弟",
+        "desc": "结义弟兄"
+      }
+    ]
+  },
+  {
+    "id": "zhangfei",
+    "name": "张飞",
+    "dynasty": "三国",
+    "field": "军事武将",
+    "influence": 93,
+    "lifespan": "？—221年",
+    "bio": "蜀汉猛将，勇猛过人。",
+    "achievements": [
+      "当阳桥喝退曹军",
+      "平定西川立下战功"
+    ],
+    "relations": [
+      {
+        "target": "guanyu",
+        "type": "兄弟",
+        "desc": "桃园三结义"
+      }
+    ]
+  },
+  {
+    "id": "zhouyu",
+    "name": "周瑜",
+    "dynasty": "三国",
+    "field": "军事武将",
+    "influence": 94,
+    "lifespan": "175—210年",
+    "bio": "东吴大都督，赤壁之战统帅。",
+    "achievements": [
+      "主导赤壁火攻大败曹军",
+      "奠定江东基业"
+    ],
+    "relations": []
+  },
+  {
+    "id": "simayi",
+    "name": "司马懿",
+    "dynasty": "三国",
+    "field": "军事武将",
+    "influence": 95,
+    "lifespan": "179—251年",
+    "bio": "西晋王朝奠基人，顶级谋略家。",
+    "achievements": [
+      "抵御诸葛亮北伐",
+      "平定辽东叛乱",
+      "为司马氏篡魏铺路"
+    ],
+    "relations": []
+  },
+  {
+    "id": "taoyuanming",
+    "name": "陶渊明",
+    "dynasty": "东晋",
+    "field": "文学",
+    "influence": 95,
+    "lifespan": "352—427年",
+    "bio": "田园诗派鼻祖。",
+    "achievements": [
+      "开创田园诗歌",
+      "《桃花源记》流传千古"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wangxizhi",
+    "name": "王羲之",
+    "dynasty": "东晋",
+    "field": "文学",
+    "influence": 96,
+    "lifespan": "303—361年",
+    "bio": "书圣，行书巅峰。",
+    "achievements": [
+      "写下天下第一行书《兰亭集序》",
+      "完善行书书法体系"
+    ],
+    "relations": []
+  },
+  {
+    "id": "chongzhizhi",
+    "name": "祖冲之",
+    "dynasty": "南北朝",
+    "field": "科技工艺",
+    "influence": 94,
+    "lifespan": "429—500年",
+    "bio": "古代顶尖数学家、天文学家。",
+    "achievements": [
+      "算出圆周率精确到小数点后七位",
+      "编制大明历"
+    ],
+    "relations": []
+  },
+  {
+    "id": "jiakang",
+    "name": "嵇康",
+    "dynasty": "魏晋",
+    "field": "文学",
+    "influence": 92,
+    "lifespan": "224—263年",
+    "bio": "竹林七贤之首，名士代表。",
+    "achievements": [
+      "魏晋名士风骨代表，擅长琴乐诗文"
+    ],
+    "relations": []
+  },
+  {
+    "id": "yuanshao",
+    "name": "袁绍",
+    "dynasty": "三国",
+    "field": "政治帝王",
+    "influence": 90,
+    "lifespan": "？—202年",
+    "bio": "东汉末年北方群雄盟主。",
+    "achievements": [
+      "讨伐董卓盟主，一度坐拥四州之地"
+    ],
+    "relations": [
+      {
+        "target": "caocao",
+        "type": "敌对",
+        "desc": "官渡之战对手"
+      }
+    ]
+  },
+  {
+    "id": "luxun",
+    "name": "陆逊",
+    "dynasty": "三国",
+    "field": "军事武将",
+    "influence": 92,
+    "lifespan": "183—245年",
+    "bio": "东吴名将，夷陵之战大破蜀军。",
+    "achievements": [
+      "火烧连营击败刘备大军",
+      "镇守荆州防线"
+    ],
+    "relations": []
+  },
+  {
+    "id": "sima yan",
+    "name": "司马炎",
+    "dynasty": "西晋",
+    "field": "政治帝王",
+    "influence": 91,
+    "lifespan": "236—290年",
+    "bio": "西晋开国皇帝，一统三国乱世。",
+    "achievements": [
+      "灭亡东吴，结束汉末百年分裂局面"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xiean",
+    "name": "谢安",
+    "dynasty": "东晋",
+    "field": "政治帝王",
+    "influence": 93,
+    "lifespan": "320—385年",
+    "bio": "东晋名相，指挥淝水之战。",
+    "achievements": [
+      "淝水之战以少胜多击败前秦，稳住东晋半壁江山"
+    ],
+    "relations": []
+  },
+  {
+    "id": "tuobahong",
+    "name": "拓跋宏",
+    "dynasty": "北魏",
+    "field": "政治帝王",
+    "influence": 94,
+    "lifespan": "467—499年",
+    "bio": "北魏孝文帝，推行汉化改革。",
+    "achievements": [
+      "迁都洛阳，全面汉化，促进民族大融合"
+    ],
+    "relations": []
+  },
+  {
+    "id": "lijing",
+    "name": "郦道元",
+    "dynasty": "北魏",
+    "field": "文学",
+    "influence": 91,
+    "lifespan": "472—527年",
+    "bio": "地理学家。",
+    "achievements": [
+      "编撰《水经注》，记录全国江河地理风貌"
+    ],
+    "relations": []
+  },
+  {
+    "id": "jiesixie",
+    "name": "贾思勰",
+    "dynasty": "北朝",
+    "field": "科技工艺",
+    "influence": 91,
+    "lifespan": "南北朝时期",
+    "bio": "农学家。",
+    "achievements": [
+      "写下《齐民要术》，中国第一部完整农学典籍"
+    ],
+    "relations": []
+  },
+  {
+    "id": "gukaizhi",
+    "name": "顾恺之",
+    "dynasty": "东晋",
+    "field": "文学",
+    "influence": 90,
+    "lifespan": "348—409年",
+    "bio": "六朝画祖。",
+    "achievements": [
+      "提出以形写神，奠定中国画理论基础"
+    ]
+  },
+  {
+    "id": "wen-di-sui",
+    "name": "隋文帝杨坚",
+    "dynasty": "隋",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "541—604年",
+    "bio": "结束南北朝分裂，重新一统华夏。",
+    "achievements": [
+      "统一南北",
+      "创立三省六部制",
+      "开创开皇盛世"
+    ],
+    "relations": []
+  },
+  {
+    "id": "tang-taizong",
+    "name": "唐太宗李世民",
+    "dynasty": "唐",
+    "field": "政治帝王",
+    "influence": 99,
+    "lifespan": "598—649年",
+    "bio": "开创贞观之治，万国来朝的天可汗。",
+    "achievements": [
+      "贞观盛世",
+      "平定四方",
+      "完善科举制度",
+      "大唐盛世奠基者"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wu-zetian",
+    "name": "武则天",
+    "dynasty": "唐",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "624—705年",
+    "bio": "中国历史上唯一正统女皇帝。",
+    "achievements": [
+      "执掌朝政数十年",
+      "完善科举殿试",
+      "承贞观启开元"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xuanzong-tang",
+    "name": "唐玄宗李隆基",
+    "dynasty": "唐",
+    "field": "政治帝王",
+    "influence": 96,
+    "lifespan": "685—762年",
+    "bio": "一手开创开元盛世，也酿成安史之乱。",
+    "achievements": [
+      "开元盛世达到大唐顶峰",
+      "盛唐文化全面繁荣"
+    ],
+    "relations": []
+  },
+  {
+    "id": "fang-xuanling",
+    "name": "房玄龄",
+    "dynasty": "唐",
+    "field": "政治帝王",
+    "influence": 93,
+    "lifespan": "579—648年",
+    "bio": "贞观名相，太宗核心谋臣。",
+    "achievements": [
+      "辅佐太宗治国",
+      "修订律令，奠定唐初制度"
+    ],
+    "relations": [
+      {
+        "target": "tang-taizong",
+        "type": "君臣",
+        "desc": "贞观重臣"
+      }
+    ]
+  },
+  {
+    "id": "wei-zheng",
+    "name": "魏征",
+    "dynasty": "唐",
+    "field": "政治帝王",
+    "influence": 94,
+    "lifespan": "580—643年",
+    "bio": "千古谏臣，以直言进谏闻名。",
+    "achievements": [
+      "屡次直言规劝帝王",
+      "促成贞观清明政风"
+    ],
+    "relations": [
+      {
+        "target": "tang-taizong",
+        "type": "君臣",
+        "desc": "君臣纳谏佳话"
+      }
+    ]
+  },
+  {
+    "id": "li-jing",
+    "name": "李靖",
+    "dynasty": "唐",
+    "field": "军事武将",
+    "influence": 96,
+    "lifespan": "571—649年",
+    "bio": "初唐第一名将，出将入相。",
+    "achievements": [
+      "平定萧梁，北破突厥，横扫吐谷浑"
+    ],
+    "relations": []
+  },
+  {
+    "id": "li-bai",
+    "name": "李白",
+    "dynasty": "唐",
+    "field": "文学",
+    "influence": 99,
+    "lifespan": "701—762年",
+    "bio": "诗仙，盛唐浪漫诗歌巅峰。",
+    "achievements": [
+      "浪漫主义诗歌顶峰",
+      "《将进酒》《蜀道难》"
+    ],
+    "relations": [
+      {
+        "target": "du-fu",
+        "type": "同僚",
+        "desc": "李杜相逢"
+      }
+    ]
+  },
+  {
+    "id": "du-fu",
+    "name": "杜甫",
+    "dynasty": "唐",
+    "field": "文学",
+    "influence": 98,
+    "lifespan": "712—770年",
+    "bio": "诗圣，记录乱世苍生疾苦。",
+    "achievements": [
+      "现实主义诗歌集大成",
+      "三吏三别，诗史流传"
+    ],
+    "relations": [
+      {
+        "target": "li-bai",
+        "type": "同僚",
+        "desc": "李杜挚友"
+      }
+    ]
+  },
+  {
+    "id": "bai-juyi",
+    "name": "白居易",
+    "dynasty": "唐",
+    "field": "文学",
+    "influence": 95,
+    "lifespan": "772—846年",
+    "bio": "新乐府运动领袖，诗歌通俗易懂。",
+    "achievements": [
+      "《长恨歌》《琵琶行》",
+      "推行通俗诗文革新"
+    ],
+    "relations": []
+  },
+  {
+    "id": "han-yu",
+    "name": "韩愈",
+    "dynasty": "唐",
+    "field": "文学",
+    "influence": 94,
+    "lifespan": "768—824年",
+    "bio": "古文运动领袖，唐宋八大家之首。",
+    "achievements": [
+      "反对骈文浮华文风，开创散文新体"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xuan-zang",
+    "name": "玄奘",
+    "dynasty": "唐",
+    "field": "思想文化",
+    "influence": 95,
+    "lifespan": "602—664年",
+    "bio": "西行取经的高僧。",
+    "achievements": [
+      "远赴天竺求取佛经",
+      "翻译经文，写下《大唐西域记》"
+    ],
+    "relations": []
+  },
+  {
+    "id": "sun-simiao",
+    "name": "孙思邈",
+    "dynasty": "唐",
+    "field": "科技工艺",
+    "influence": 93,
+    "lifespan": "541—682年",
+    "bio": "药王，古代医药大家。",
+    "achievements": [
+      "编撰《千金方》，奠定中医临床体系"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wu-daozi",
+    "name": "吴道子",
+    "dynasty": "唐",
+    "field": "文学",
+    "influence": 92,
+    "lifespan": "约680—759年",
+    "bio": "画圣，人物画宗师。",
+    "achievements": [
+      "线条飘逸，开创后世人物绘画范式"
+    ],
+    "relations": []
+  },
+  {
+    "id": "guo-ziyi",
+    "name": "郭子仪",
+    "dynasty": "唐",
+    "field": "军事武将",
+    "influence": 94,
+    "lifespan": "697—781年",
+    "bio": "平定安史之乱，再造大唐江山。",
+    "achievements": [
+      "收复长安洛阳，平定藩镇叛乱"
+    ],
+    "relations": []
+  },
+  {
+    "id": "di-renjie",
+    "name": "狄仁杰",
+    "dynasty": "唐",
+    "field": "政治帝王",
+    "influence": 92,
+    "lifespan": "630—700年",
+    "bio": "武周名相，知人善任。",
+    "achievements": [
+      "稳固朝政，举荐大批能臣，保全李唐国祚"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wang-wei",
+    "name": "王维",
+    "dynasty": "唐",
+    "field": "文学",
+    "influence": 93,
+    "lifespan": "699—761年",
+    "bio": "山水田园诗宗师，诗画双绝。",
+    "achievements": [
+      "山水诗意境悠远，开创文人山水画"
+    ],
+    "relations": []
+  },
+  {
+    "id": "lu-tong",
+    "name": "陆羽",
+    "dynasty": "唐",
+    "field": "科技工艺",
+    "influence": 90,
+    "lifespan": "733—804年",
+    "bio": "茶圣。",
+    "achievements": [
+      "著《茶经》，奠定中华茶文化体系"
+    ],
+    "relations": []
+  },
+  {
+    "id": "chao-cuo",
+    "name": "晁错",
+    "dynasty": "西汉",
+    "field": "政治帝王",
+    "influence": 90,
+    "lifespan": "前200—前154年",
+    "bio": "西汉政论家，力主削藩。",
+    "achievements": [
+      "推行重农政策，谋划削弱诸侯势力"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wang-zhaojun",
+    "name": "王昭君",
+    "dynasty": "西汉",
+    "field": "外交",
+    "influence": 90,
+    "lifespan": "西汉时期",
+    "bio": "和亲塞外，换来汉匈长久和平。",
+    "achievements": [
+      "远嫁匈奴，维持边疆数十年安定"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhaokuangyin",
+    "name": "赵匡胤",
+    "dynasty": "北宋",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "927—976年",
+    "bio": "宋太祖，结束五代十国乱世。",
+    "achievements": [
+      "陈桥兵变黄袍加身",
+      "杯酒释兵权",
+      "建立大宋王朝"
+    ],
+    "relations": []
+  },
+  {
+    "id": "fanzhongyan",
+    "name": "范仲淹",
+    "dynasty": "北宋",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "989—1052年",
+    "bio": "北宋名臣，文臣典范。",
+    "achievements": [
+      "主持庆历新政",
+      "先天下之忧而忧",
+      "写下《岳阳楼记》"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wanganshi",
+    "name": "王安石",
+    "dynasty": "北宋",
+    "field": "政治帝王",
+    "influence": 96,
+    "lifespan": "1021—1086年",
+    "bio": "北宋变法宰相，唐宋八大家之一。",
+    "achievements": [
+      "熙宁变法图强",
+      "诗文开一代文风"
+    ],
+    "relations": []
+  },
+  {
+    "id": "sima guang",
+    "name": "司马光",
+    "dynasty": "北宋",
+    "field": "政治帝王",
+    "influence": 94,
+    "lifespan": "1019—1086年",
+    "bio": "史学大家，保守派领袖。",
+    "achievements": [
+      "主编编年通史《资治通鉴》",
+      "反对激进变法"
+    ],
+    "relations": [
+      {
+        "target": "wanganshi",
+        "type": "政见对立",
+        "desc": "新旧党争"
+      }
+    ]
+  },
+  {
+    "id": "yuefei",
+    "name": "岳飞",
+    "dynasty": "南宋",
+    "field": "军事武将",
+    "influence": 98,
+    "lifespan": "1103—1142年",
+    "bio": "南宋抗金名将，民族英雄。",
+    "achievements": [
+      "组建岳家军",
+      "北伐收复中原失地",
+      "《满江红》传世"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wuyi",
+    "name": "文天祥",
+    "dynasty": "南宋",
+    "field": "军事武将",
+    "influence": 97,
+    "lifespan": "1236—1283年",
+    "bio": "南宋末代忠臣，气节楷模。",
+    "achievements": [
+      "起兵抗元",
+      "人生自古谁无死，留取丹心照汗青"
+    ],
+    "relations": []
+  },
+  {
+    "id": "sushi",
+    "name": "苏轼",
+    "dynasty": "北宋",
+    "field": "文学",
+    "influence": 99,
+    "lifespan": "1037—1101年",
+    "bio": "东坡居士，宋代文学第一人。",
+    "achievements": [
+      "诗、词、文、书、画全才",
+      "宋词豪放派巅峰",
+      "唐宋八大家"
+    ],
+    "relations": []
+  },
+  {
+    "id": "liqingzhao",
+    "name": "李清照",
+    "dynasty": "两宋",
+    "field": "文学",
+    "influence": 96,
+    "lifespan": "1084—约1155年",
+    "bio": "千古第一才女，婉约词宗。",
+    "achievements": [
+      "完善婉约词体",
+      "前后两期词作写尽家国悲欢"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xinqiji",
+    "name": "辛弃疾",
+    "dynasty": "南宋",
+    "field": "文学",
+    "influence": 95,
+    "lifespan": "1140—1207年",
+    "bio": "词中之龙，文武双全。",
+    "achievements": [
+      "豪放词顶峰",
+      "壮志难酬的爱国篇章"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhuxi",
+    "name": "朱熹",
+    "dynasty": "南宋",
+    "field": "思想文化",
+    "influence": 96,
+    "lifespan": "1130—1200年",
+    "bio": "理学集大成者，儒学大宗师。",
+    "achievements": [
+      "创立程朱理学",
+      "注解四书，影响后世文教七百年"
+    ],
+    "relations": []
+  },
+  {
+    "id": "shenkuo",
+    "name": "沈括",
+    "dynasty": "北宋",
+    "field": "科技工艺",
+    "influence": 93,
+    "lifespan": "1031—1095年",
+    "bio": "宋代全能科学家。",
+    "achievements": [
+      "撰写《梦溪笔谈》，记录古代科技成就"
+    ],
+    "relations": []
+  },
+  {
+    "id": "bisheng",
+    "name": "毕昇",
+    "dynasty": "北宋",
+    "field": "科技工艺",
+    "influence": 94,
+    "lifespan": "北宋年间",
+    "bio": "活字印刷术发明人。",
+    "achievements": [
+      "发明胶泥活字印刷，推动世界文明传播"
+    ],
+    "relations": []
+  },
+  {
+    "id": "guohanqing",
+    "name": "关汉卿",
+    "dynasty": "元",
+    "field": "文学",
+    "influence": 95,
+    "lifespan": "约1234—1300年",
+    "bio": "元曲奠基人，曲圣。",
+    "achievements": [
+      "创作《窦娥冤》，奠定元杂剧体裁"
+    ],
+    "relations": []
+  },
+  {
+    "id": "kublai",
+    "name": "忽必烈",
+    "dynasty": "元",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "1215—1294年",
+    "bio": "元朝开国皇帝，大一统君主。",
+    "achievements": [
+      "建立元朝，一统全国，开拓辽阔疆域"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhenjiu",
+    "name": "郭守敬",
+    "dynasty": "元",
+    "field": "科技工艺",
+    "influence": 93,
+    "lifespan": "1231—1316年",
+    "bio": "元代天文水利大家。",
+    "achievements": [
+      "修订《授时历》，精度领先世界三百年"
+    ],
+    "relations": []
+  },
+  {
+    "id": "bao zheng",
+    "name": "包拯",
+    "dynasty": "北宋",
+    "field": "政治帝王",
+    "influence": 92,
+    "lifespan": "999—1062年",
+    "bio": "铁面无私包青天。",
+    "achievements": [
+      "刚正不阿，成为后世清官符号"
+    ],
+    "relations": []
+  },
+  {
+    "id": "ouyangxiu",
+    "name": "欧阳修",
+    "dynasty": "北宋",
+    "field": "文学",
+    "influence": 94,
+    "lifespan": "1007—1072年",
+    "bio": "北宋文坛领袖。",
+    "achievements": [
+      "领导诗文革新运动，位列唐宋八大家"
+    ],
+    "relations": []
+  },
+  {
+    "id": "lu you",
+    "name": "陆游",
+    "dynasty": "南宋",
+    "field": "文学",
+    "influence": 93,
+    "lifespan": "1125—1210年",
+    "bio": "南宋爱国第一诗人。",
+    "achievements": [
+      "一生作诗万首，至死仍心系收复中原"
+    ],
+    "relations": []
+  },
+  {
+    "id": "han shizhong",
+    "name": "韩世忠",
+    "dynasty": "南宋",
+    "field": "军事武将",
+    "influence": 92,
+    "lifespan": "1089—1151年",
+    "bio": "南宋中兴四大名将之一。",
+    "achievements": [
+      "黄天荡围困金军主力，保卫江南国土"
+    ],
+    "relations": []
+  },
+  {
+    "id": "huang daopo",
+    "name": "黄道婆",
+    "dynasty": "元",
+    "field": "科技工艺",
+    "influence": 90,
+    "lifespan": "1245—1330年",
+    "bio": "棉纺织技术革新家。",
+    "achievements": [
+      "改良纺织机具，推动全国棉纺产业发展"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhuyuanzhang",
+    "name": "朱元璋",
+    "dynasty": "明",
+    "field": "政治帝王",
+    "influence": 98,
+    "lifespan": "1328—1398年",
+    "bio": "明朝开国皇帝，布衣出身推翻元朝统治。",
+    "achievements": [
+      "驱逐蒙元，统一华夏",
+      "休养生息，建立完善官僚制度"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhudi",
+    "name": "朱棣",
+    "dynasty": "明",
+    "field": "政治帝王",
+    "influence": 97,
+    "lifespan": "1360—1424年",
+    "bio": "明成祖，开创永乐盛世。",
+    "achievements": [
+      "迁都北京",
+      "派郑和下西洋",
+      "编修《永乐大典》",
+      "五次北征蒙古"
+    ],
+    "relations": []
+  },
+  {
+    "id": "liubowen",
+    "name": "刘伯温",
+    "dynasty": "明",
+    "field": "政治帝王",
+    "influence": 94,
+    "lifespan": "1311—1375年",
+    "bio": "开国谋臣，神机妙算的谋略家。",
+    "achievements": [
+      "辅佐朱元璋平定群雄，谋划明朝立国方略"
+    ],
+    "relations": [
+      {
+        "target": "zhuyuanzhang",
+        "type": "君臣",
+        "desc": "开国智囊"
+      }
+    ]
+  },
+  {
+    "id": "yuqian",
+    "name": "于谦",
+    "dynasty": "明",
+    "field": "政治帝王",
+    "influence": 95,
+    "lifespan": "1398—1457年",
+    "bio": "挽救大明于危亡的救国名臣。",
+    "achievements": [
+      "北京保卫战击退瓦剌，守住大明江山"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wangshouren",
+    "name": "王阳明",
+    "dynasty": "明",
+    "field": "思想文化",
+    "influence": 97,
+    "lifespan": "1472—1529年",
+    "bio": "心学集大成者，立德立功立言三不朽。",
+    "achievements": [
+      "创立阳明心学",
+      "平定宁王叛乱，文武双全"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhangjuzheng",
+    "name": "张居正",
+    "dynasty": "明",
+    "field": "政治帝王",
+    "influence": 96,
+    "lifespan": "1525—1582年",
+    "bio": "万历内阁首辅，明代第一改革家。",
+    "achievements": [
+      "一条鞭法改革",
+      "整顿吏治，为明朝续命数十年"
+    ],
+    "relations": []
+  },
+  {
+    "id": "qijiguang",
+    "name": "戚继光",
+    "dynasty": "明",
+    "field": "军事武将",
+    "influence": 95,
+    "lifespan": "1528—1588年",
+    "bio": "抗倭名将，百战无一败。",
+    "achievements": [
+      "编练戚家军，肃清东南沿海倭寇"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhengchenggong",
+    "name": "郑成功",
+    "dynasty": "明",
+    "field": "军事武将",
+    "influence": 94,
+    "lifespan": "1624—1662年",
+    "bio": "民族英雄，收复宝岛台湾。",
+    "achievements": [
+      "击败荷兰殖民者，收复台湾领土"
+    ],
+    "relations": []
+  },
+  {
+    "id": "li shizhen",
+    "name": "李时珍",
+    "dynasty": "明",
+    "field": "科技工艺",
+    "influence": 95,
+    "lifespan": "1518—1593年",
+    "bio": "明代医药巨擘。",
+    "achievements": [
+      "历时二十七年编撰医药巨著《本草纲目》"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xu xiake",
+    "name": "徐霞客",
+    "dynasty": "明",
+    "field": "文学",
+    "influence": 92,
+    "lifespan": "1587—1641年",
+    "bio": "千古旅行家，地理探险家。",
+    "achievements": [
+      "走遍山河，写下地理名著《徐霞客游记》"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xu guangqi",
+    "name": "徐光启",
+    "dynasty": "明",
+    "field": "科技工艺",
+    "influence": 92,
+    "lifespan": "1562—1633年",
+    "bio": "中西科技交流先驱。",
+    "achievements": [
+      "翻译《几何原本》，撰写农学著作《农政全书》"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wuchengen",
+    "name": "吴承恩",
+    "dynasty": "明",
+    "field": "文学",
+    "influence": 94,
+    "lifespan": "约1506—1583年",
+    "bio": "《西游记》作者。",
+    "achievements": [
+      "创作古典神魔小说巅峰之作《西游记》"
+    ],
+    "relations": []
+  },
+  {
+    "id": "luozhonghuan",
+    "name": "罗贯中",
+    "dynasty": "元末明初",
+    "field": "文学",
+    "influence": 94,
+    "lifespan": "约1330—1400年",
+    "bio": "章回小说鼻祖。",
+    "achievements": [
+      "写成《三国演义》，开创历史演义文体"
+    ],
+    "relations": []
+  },
+  {
+    "id": "shinaian",
+    "name": "施耐庵",
+    "dynasty": "元末明初",
+    "field": "文学",
+    "influence": 94,
+    "lifespan": "1296—1370年",
+    "bio": "白话小说奠基人。",
+    "achievements": [
+      "创作英雄传奇小说《水浒传》"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zhenghe",
+    "name": "郑和",
+    "dynasty": "明",
+    "field": "外交",
+    "influence": 95,
+    "lifespan": "1371—1433年",
+    "bio": "大航海时代先行者。",
+    "achievements": [
+      "七次下西洋，远航印度洋数十国"
+    ],
+    "relations": []
+  },
+  {
+    "id": "yuansuchonghuan",
+    "name": "袁崇焕",
+    "dynasty": "明",
+    "field": "军事武将",
+    "influence": 92,
+    "lifespan": "1584—1630年",
+    "bio": "辽东防线支柱，抵御后金入关。",
+    "achievements": [
+      "宁远大捷击败努尔哈赤，固守辽东边关"
+    ],
+    "relations": []
+  },
+  {
+    "id": "tangyin",
+    "name": "唐寅",
+    "dynasty": "明",
+    "field": "文学",
+    "influence": 91,
+    "lifespan": "1470—1524年",
+    "bio": "江南第一风流才子，书画大家。",
+    "achievements": [
+      "诗书画三绝，吴门四家代表人物"
+    ],
+    "relations": []
+  },
+  {
+    "id": "songyingxing",
+    "name": "宋应星",
+    "dynasty": "明",
+    "field": "科技工艺",
+    "influence": 92,
+    "lifespan": "1587—1666年",
+    "bio": "古代工艺技术记录者。",
+    "achievements": [
+      "著《天工开物》，记录手工业全套技术"
+    ],
+    "relations": []
+  },
+  {
+    "id": "li zicheng",
+    "name": "李自成",
+    "dynasty": "明末",
+    "field": "军事武将",
+    "influence": 90,
+    "lifespan": "1606—1645年",
+    "bio": "明末农民起义领袖。",
+    "achievements": [
+      "率军攻入北京，推翻明朝统治"
+    ],
+    "relations": []
+  },
+  {
+    "id": "chongzhen",
+    "name": "崇祯帝",
+    "dynasty": "明",
+    "field": "政治帝王",
+    "influence": 90,
+    "lifespan": "1611—1644年",
+    "bio": "明朝末代帝王。",
+    "achievements": [
+      "勤政力图挽救王朝，最终自缢煤山"
+    ],
+    "relations": []
+  },
+  {
+    "id": "taijia",
+    "name": "太甲",
+    "dynasty": "商朝",
+    "field": "政治帝王",
+    "influence": 88,
+    "lifespan": "商代早期",
+    "bio": "商朝第四位君主，悔过勤政成就盛世。",
+    "achievements": [
+      "改过自新励精图治，开创商朝稳定局面"
+    ],
+    "relations": []
+  },
+  {
+    "id": "wuding",
+    "name": "武丁",
+    "dynasty": "商朝",
+    "field": "政治帝王",
+    "influence": 89,
+    "lifespan": "商代中后期",
+    "bio": "商朝鼎盛时期君主，大举开疆拓土。",
+    "achievements": [
+      "任用贤能，征伐四方诸侯，缔造武丁中兴"
+    ],
+    "relations": []
+  },
+  {
+    "id": "fuhao",
+    "name": "妇好",
+    "dynasty": "商朝",
+    "field": "军事武将",
+    "influence": 87,
+    "lifespan": "商代武丁时期",
+    "bio": "华夏有史记载第一位女军事统帅。",
+    "achievements": [
+      "领兵平定多方部落，主持大型祭祀典礼"
+    ],
+    "relations": [
+      {
+        "target": "wuding",
+        "type": "夫妻",
+        "desc": "武丁王后"
+      }
+    ]
+  },
+  {
+    "id": "zhouxuanwang",
+    "name": "周宣王",
+    "dynasty": "西周",
+    "field": "政治帝王",
+    "influence": 86,
+    "lifespan": "？—公元前782年",
+    "bio": "中兴周室的一代君主。",
+    "achievements": [
+      "重振周王室权威，征讨四方蛮夷，史称宣王中兴"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zichan",
+    "name": "子产",
+    "dynasty": "春秋郑国",
+    "field": "政治帝王",
+    "influence": 88,
+    "lifespan": "？—公元前522年",
+    "bio": "春秋郑国名相，法家先驱。",
+    "achievements": [
+      "铸刑书公布成文法，改革内政保全郑国"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xunzi",
+    "name": "荀子",
+    "dynasty": "战国",
+    "field": "思想文化",
+    "influence": 89,
+    "lifespan": "公元前313—前238年",
+    "bio": "先秦儒家三巨头之一，礼法并重。",
+    "achievements": [
+      "主张性恶论，融汇儒法思想，培养李斯、韩非"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xu xing",
+    "name": "许行",
+    "dynasty": "战国",
+    "field": "思想文化",
+    "influence": 82,
+    "lifespan": "战国中期",
+    "bio": "农家学派创始人。",
+    "achievements": [
+      "主张君民并耕，提倡重农平等思想"
+    ],
+    "relations": []
+  },
+  {
+    "id": "zouyan",
+    "name": "邹衍",
+    "dynasty": "战国",
+    "field": "思想文化",
+    "influence": 83,
+    "lifespan": "战国齐人",
+    "bio": "阴阳五行学说宗师。",
+    "achievements": [
+      "创立五德终始学说，影响历代王朝更替理论"
+    ],
+    "relations": []
+  },
+  {
+    "id": "su qin",
+    "name": "苏秦",
+    "dynasty": "战国",
+    "field": "政治帝王",
+    "influence": 87,
+    "lifespan": "？—公元前284年",
+    "bio": "合纵六国的纵横家。",
+    "achievements": [
+      "佩六国相印，联合诸侯制衡强秦"
+    ],
+    "relations": [
+      {
+        "target": "zhangyi",
+        "type": "政见敌对",
+        "desc": "纵横对手"
+      }
+    ]
+  },
+  {
+    "id": "zhangyi",
+    "name": "张仪",
+    "dynasty": "战国",
+    "field": "政治帝王",
+    "influence": 87,
+    "lifespan": "？—公元前309年",
+    "bio": "连横外交策略开创者。",
+    "achievements": [
+      "辅佐秦国瓦解六国联盟，蚕食诸侯国土"
+    ],
+    "relations": []
+  },
+  {
+    "id": "simacuo",
+    "name": "司马错",
+    "dynasty": "战国秦",
+    "field": "军事武将",
+    "influence": 85,
+    "lifespan": "战国中期",
+    "bio": "秦国名将，力主攻取巴蜀。",
+    "achievements": [
+      "率军平定巴蜀，为秦国获取天府粮仓"
+    ],
+    "relations": []
+  },
+  {
+    "id": "mengchangjun",
+    "name": "孟尝君田文",
+    "dynasty": "战国齐",
+    "field": "政治帝王",
+    "influence": 84,
+    "lifespan": "？—公元前279年",
+    "bio": "战国四公子之首，广招门客。",
+    "achievements": [
+      "养士数千，合纵伐秦，名动天下诸侯"
+    ],
+    "relations": []
+  },
+  {
+    "id": "pingyuanjun",
+    "name": "平原君赵胜",
+    "dynasty": "战国赵",
+    "field": "政治帝王",
+    "influence": 83,
+    "lifespan": "？—公元前251年",
+    "bio": "赵国宗室名臣，战国四公子之一。",
+    "achievements": [
+      "散尽家财坚守邯郸，保住赵国社稷"
+    ],
+    "relations": []
+  },
+  {
+    "id": "xinlingjun",
+    "name": "信陵君魏无忌",
+    "dynasty": "战国魏",
+    "field": "军事武将",
+    "influence": 86,
+    "lifespan": "？—公元前243年",
+    "bio": "战国四公子里军事才能最强者。",
+    "achievements": [
+      "窃符救赵，率领五国联军击败秦军"
+    ],
+    "relations": []
+  },
+  {
+    "id": "chunshenjun",
+    "name": "春申君黄歇",
+    "dynasty": "战国楚",
+    "field": "政治帝王",
+    "influence": 82,
+    "lifespan": "？—公元前238年",
+    "bio": "楚国令尹，战国四公子。",
+    "achievements": [
+      "兴修水利，领兵对抗秦国扩张"
+    ],
+    "relations": []
+  },
+  {
+    "id": "liuyi",
+    "name": "柳下惠",
+    "dynasty": "春秋鲁",
+    "field": "思想文化",
+    "influence": 81,
+    "lifespan": "公元前720—前621年",
+    "bio": "坐怀不乱的道德名士。",
+    "achievements": [
+      "正直守礼，被孟子尊为百世之师"
+    ],
+    "relations": []
+  },
+  {
+    "id": "bo yi",
+    "name": "伯夷",
+    "dynasty": "商周",
+    "field": "思想文化",
+    "influence": 80,
+    "lifespan": "商周交替时期",
+    "bio": "上古清高隐士代表。",
+    "achievements": [
+      "不食周粟饿死首阳山，成为气节标杆"
+    ],
+    "relations": [
+      {
+        "target": "shuqi",
+        "type": "兄弟",
+        "desc": "兄弟二人守义而死"
+      }
+    ]
+  },
+  {
+    "id": "sunshu'ao",
+    "name": "孙叔敖",
+    "dynasty": "春秋楚",
+    "field": "政治帝王",
+    "influence": 86,
+    "lifespan": "春秋楚庄王时期",
+    "bio": "楚国贤相，治水名臣。",
+    "achievements": [
+      "修建芍陂水利，辅佐楚庄王称霸诸侯"
+    ],
+    "relations": []
+  },
+  {
+    "id": "bianzhuang",
+    "name": "卞庄子",
+    "dynasty": "春秋鲁",
+    "field": "军事武将",
+    "influence": 78,
+    "lifespan": "春秋中期",
+    "bio": "勇武无双的武士。",
+    "achievements": [
+      "一举刺杀两虎，勇猛冠绝列国"
+    ],
+    "relations": []
+  },
+  {
+    "id": "gongshuban",
+    "name": "公输班",
+    "dynasty": "战国鲁",
+    "field": "科技工艺",
+    "influence": 84,
+    "lifespan": "公元前507—前444年",
+    "bio": "即鲁班，土木工匠祖师。",
+    "achievements": [
+      "发明木工器械，制造攻城云梯"
+    ],
+    "relations": []
+  }
+]

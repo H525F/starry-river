@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>网页抓取器</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{background:#0a0a1a;color:#ccc;font-family:monospace;padding:20px;height:100vh;display:flex;flex-direction:column}
+        h2{color:#d4b868;margin-bottom:16px}
+        .row{display:flex;gap:10px;margin-bottom:12px}
+        input{flex:1;padding:10px;background:#111;border:1px solid #333;color:#fff;font-size:14px;border-radius:6px}
+        button{padding:10px 20px;background:#d4b868;color:#111;border:none;font-weight:bold;border-radius:6px;cursor:pointer}
+        button:hover{background:#e0c878}
+        #status{color:#888;margin-bottom:10px;font-size:13px}
+        #preview{flex:1;background:#050510;border:1px solid #222;border-radius:8px;padding:16px;overflow:auto;white-space:pre-wrap;font-size:12px;line-height:1.5;color:#aaa}
+        .info{display:flex;gap:20px;font-size:12px;color:#666;margin-bottom:8px}
+        select{padding:8px;background:#111;border:1px solid #333;color:#fff;border-radius:6px}
+    </style>
+</head>
+<body>
+    <h2>🌐 浏览器抓取 → 保存到项目文件夹</h2>
+    <div class="row">
+        <input id="url" placeholder="输入网址 https://..." value="https://shiyun.cohenjikan.com">
+        <input id="fname" placeholder="文件名" value="fetched.html" style="flex:0.4">
+        <select id="mode">
+            <option value="text">纯文本</option>
+            <option value="html">完整HTML</option>
+        </select>
+        <button onclick="doFetch()">抓取并保存</button>
+    </div>
+    <div id="status">就绪 — 输入URL点击抓取</div>
+    <div class="info">
+        <span id="sizeInfo"></span>
+        <span id="timeInfo"></span>
+    </div>
+    <div id="preview">抓取内容将在此预览...</div>
+
+    <script>
+    async function doFetch() {
+        const url = document.getElementById('url').value.trim();
+        const fname = document.getElementById('fname').value.trim() || 'fetched.txt';
+        const mode = document.getElementById('mode').value;
+        const status = document.getElementById('status');
+        const preview = document.getElementById('preview');
+
+        if (!url) { status.textContent = '请输入URL'; return; }
+
+        status.textContent = '⏳ 抓取中...';
+        const t0 = Date.now();
+
+        try {
+            // 通过服务端代理抓取（绕过CORS）
+            const proxyUrl = '/proxy?url=' + encodeURIComponent(url);
+            const resp = await fetch(proxyUrl);
+            const raw = await resp.text();
+            const elapsed = ((Date.now() - t0) / 1000).toFixed(1);
+
+            const content = mode === 'html' ? raw : raw.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+
+            // 预览（截取前5000字符）
+            preview.textContent = content.substring(0, 5000) + (content.length > 5000 ? '\n\n...(截断)' : '');
+
+            // 保存到本地
+            status.textContent = '💾 保存中...';
+            const saveResp = await fetch('/save', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ filename: fname, content: content })
+            });
+            const result = await saveResp.json();
+
+            if (result.ok) {
+                status.textContent = `✅ 已保存: ${result.file} (${(result.size/1024).toFixed(1)}KB) — 耗时${elapsed}秒`;
+                document.getElementById('sizeInfo').textContent = `大小: ${result.size} 字符`;
+                document.getElementById('timeInfo').textContent = `耗时: ${elapsed}秒`;
+            } else {
+                status.textContent = '❌ 保存失败: ' + (result.error || '未知');
+            }
+        } catch (e) {
+            status.textContent = '❌ 抓取失败: ' + e.message;
+            preview.textContent = 'Error: ' + e.message;
+        }
+    }
+    // Enter键触发
+    document.getElementById('url').addEventListener('keydown', e => { if (e.key === 'Enter') doFetch(); });
+    </script>
+</body>
+</html>
