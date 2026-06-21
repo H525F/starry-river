@@ -2013,5 +2013,5 @@ var s3=scene.getObjectByName('farNebula');if(s3){s3.rotation.y+=dt*0.001;s3.rota
     composer.render();
 }
 
-function init(){initUI();buildScene();setTimeout(()=>document.getElementById('loading').classList.add('hidden'),800);animate();}
+function init(){initUI();buildScene();setTimeout(()=>document.getElementById('loading').classList.add('hidden'),10);animate();}
 init();
