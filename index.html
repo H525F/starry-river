@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>千古星河 · 历史名人星云</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 加载画面 -->
+    <div id="loading" class="loading-mask">
+        <div class="planet-icon"></div>
+        <p class="load-txt">千古星河，正在展开...</p>
+    </div>
+
+    <!-- Three.js 画布容器 -->
+    <div id="canvas-container"></div>
+
+    <!-- 顶部导航 -->
+    <header class="header glass">
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">千古星河</span>
+        </div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="搜索历史人物姓名..." autocomplete="off">
+            <button id="searchBtn" class="search-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+            <div id="searchSuggestions" class="search-suggestions"></div>
+        </div>
+        <button id="infoToggle" class="icon-btn" title="关于">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        </button>
+    </header>
+
+    <!-- 筛选面板 -->
+    <aside class="filter-panel glass">
+        <div class="filter-section">
+            <h3 class="filter-title">◈ 朝代</h3>
+            <div class="filter-tags" id="dynastyFilters"></div>
+        </div>
+        <div class="filter-section">
+            <h3 class="filter-title">◈ 领域</h3>
+            <div class="filter-tags" id="fieldFilters"></div>
+        </div>
+        <button id="resetFilters" class="reset-btn">重置筛选</button>
+    </aside>
+
+    <!-- 图例 -->
+    <div class="legend glass">
+        <h3 class="legend-title">星色图例</h3>
+        <div class="legend-items" id="legendItems"></div>
+    </div>
+
+    <!-- 统计信息 -->
+    <div class="stats glass" id="stats">
+        <span id="visibleCount">0</span> / <span id="totalCount">0</span> 星辰
+    </div>
+
+    <!-- 人物详情弹窗 -->
+    <div id="detailPanel" class="detail-panel glass">
+        <button id="closeDetail" class="close-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="detail-content" id="detailContent"></div>
+    </div>
+
+    <!-- 关系连线图例 -->
+    <div class="relation-legend glass">
+        <div class="relation-item"><span class="relation-line" style="background:#ffd700;"></span> 师承</div>
+        <div class="relation-item"><span class="relation-line" style="background:#7ec8e3;"></span> 同僚 / 友谊</div>
+        <div class="relation-item"><span class="relation-line" style="background:#ff6b6b;"></span> 敌对 / 论战</div>
+    </div>
+
+    <!-- 关于弹窗 -->
+    <div id="aboutPanel" class="about-panel glass" style="display:none;">
+        <button id="closeAbout" class="close-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="about-content">
+            <h2>✦ 千古星河 · 历史名人星云 ✦</h2>
+            <p>中华五千年，帝王将相、文人墨客、科学巨匠、艺术宗师——</p>
+            <p>每一位历史人物化作一颗星辰，每一个朝代聚为一个星系。</p>
+            <ul>
+                <li>👑 <strong>帝王百官</strong> — 从秦始皇到康熙，从魏征到狄仁杰</li>
+                <li>📜 <strong>文人墨客</strong> — 李白杜甫、苏轼辛弃疾、唐宋八大家</li>
+                <li>🔬 <strong>科学巨匠</strong> — 张衡、沈括、蔡伦、徐光启</li>
+                <li>🎨 <strong>艺术宗师</strong> — 王羲之、吴道子、颜真卿、顾恺之</li>
+                <li>🌀 <strong>星系形态</strong> — 唐：华丽旋涡 · 宋：棒旋 · 秦：椭圆 · 三国：三叶 · 明：环形</li>
+            </ul>
+            <p class="about-hint">🖱 拖拽旋转 · 滚轮缩放 · 右键平移 · 单击星辰查看详情 · 双击飞行定位</p>
+        </div>
+    </div>
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.157.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.157.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <script src="data.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

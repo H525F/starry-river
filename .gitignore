@@ -1,0 +1,13 @@
+build_*.js
+batch_*.json
+all_figs.json
+*_fixed.json
+converted.json
+补充人物.json
+批量人物.json
+专项人物.json
+专项人物2.json
+server.js
+fetch.html
+node_modules/
+.DS_Store
